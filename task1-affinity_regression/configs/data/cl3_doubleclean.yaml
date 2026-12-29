@@ -1,0 +1,13 @@
+defaults: [lp_pdbbind, _self_]
+name: cl3_doubleclean
+
+splits:
+  - lp_edrscc_v2_cl123_ID30
+
+test_sets:
+  lp_edrscc_v2_cl123_ID30:
+    CL3: null
+    CL3-ID60: cl123_test_novel60_cohort.csv
+    CL3-ID30: cl123_test_novel30_cohort.csv
+
+select_split: lp_edrscc_v2_cl123_ID30

@@ -1,0 +1,7 @@
+defaults: [_base, _self_]
+name: 261009_ab7v2p1_clean
+condition: atomblob_density_gradmag
+pretrain:
+  experiment: ab7v2p1_clean
+  gpus: 0
+  overrides: [accum_steps=8, +backward_scale=0.25]

@@ -1,0 +1,6 @@
+# @package mae
+defaults:
+  - _base
+  - _self_
+mask_strategy: per_group
+mask_ratio: 0.75

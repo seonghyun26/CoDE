@@ -1,0 +1,10 @@
+# @package _global_
+defaults:
+  - override /dset: CoDE_pretrain_v1
+  - override /model: v1
+  - override /mae: invfreq
+  - override /mask: uniform
+
+exp_name: cvit_g742_0623
+wandb_tags: [pretrain, cdg, 40m, g742, CoDE_pretrain_v1, mask050, uniform, atomblob7]
+num_epochs: 100

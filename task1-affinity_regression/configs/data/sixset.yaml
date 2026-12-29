@@ -1,0 +1,3 @@
+defaults: [lp_pdbbind, _self_]
+name: sixset
+splits: [lp_edrscc_v2, lp_edrscc_v2_cl123]

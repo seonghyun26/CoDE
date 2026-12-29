@@ -1,0 +1,7 @@
+# @package mae
+defaults:
+  - _base
+  - _self_
+mask_strategy: atom_biased
+mask_ratio: 0.75
+mask_atom_tau: 1.0

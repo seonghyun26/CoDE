@@ -1,0 +1,6 @@
+defaults: [_base, _self_]
+name: 260916_dgtarget_100m_v2_atombias
+run_dir: exps/pretrain/260916_dgtarget_100m_v2_atombias
+epoch: 30
+condition: atomblob
+readouts: [{name: mean, pool: mean, head: default}]

@@ -1,0 +1,337 @@
+method,max_ring_size,metric,n,center,lower,upper,shown,minimum_n,interval
+TargetDiff,12,vina_dock,63,-9.646,-11.922,-8.2715,True,5,IQR
+TargetDiff,13,vina_dock,54,-10.6035,-12.05275,-9.016250000000001,True,5,IQR
+TargetDiff,14,vina_dock,56,-10.102,-10.997250000000001,-9.3965,True,5,IQR
+TargetDiff,15,vina_dock,55,-11.006,-12.144,-9.253,True,5,IQR
+TargetDiff,16,vina_dock,25,-10.2,-12.278,-8.203,True,5,IQR
+TargetDiff,17,vina_dock,37,-10.56,-11.896,-9.197,True,5,IQR
+TargetDiff,18,vina_dock,13,-11.58,-12.605,-11.109,True,5,IQR
+TargetDiff,19,vina_dock,9,-9.842,-10.977,-9.221,True,5,IQR
+TargetDiff,20,vina_dock,5,-11.834,-13.388,-11.14,True,5,IQR
+TargetDiff,21,vina_dock,7,-9.527,-12.91,-9.29,True,5,IQR
+TargetDiff,22,vina_dock,3,,,,False,5,IQR
+TargetDiff,23,vina_dock,3,,,,False,5,IQR
+TargetDiff,24,vina_dock,0,,,,False,5,IQR
+TargetDiff,25,vina_dock,1,,,,False,5,IQR
+TargetDiff,26,vina_dock,0,,,,False,5,IQR
+TargetDiff,27,vina_dock,0,,,,False,5,IQR
+TargetDiff,28,vina_dock,0,,,,False,5,IQR
+TargetDiff,29,vina_dock,0,,,,False,5,IQR
+TargetDiff,30,vina_dock,0,,,,False,5,IQR
+TargetDiff,31,vina_dock,0,,,,False,5,IQR
+TargetDiff,32,vina_dock,0,,,,False,5,IQR
+TargetDiff,33,vina_dock,0,,,,False,5,IQR
+TargetDiff,34,vina_dock,0,,,,False,5,IQR
+TargetDiff,35,vina_dock,0,,,,False,5,IQR
+TargetDiff,36,vina_dock,0,,,,False,5,IQR
+TargetDiff,37,vina_dock,0,,,,False,5,IQR
+TargetDiff,38,vina_dock,0,,,,False,5,IQR
+TargetDiff,39,vina_dock,0,,,,False,5,IQR
+VoxBind,12,vina_dock,11,-10.678,-12.213999999999999,-10.077,True,5,IQR
+VoxBind,13,vina_dock,19,-9.158,-9.8355,-7.9510000000000005,True,5,IQR
+VoxBind,14,vina_dock,30,-9.822500000000002,-11.64575,-8.5735,True,5,IQR
+VoxBind,15,vina_dock,48,-10.346,-12.136750000000001,-8.74775,True,5,IQR
+VoxBind,16,vina_dock,32,-10.035,-12.376750000000001,-8.92625,True,5,IQR
+VoxBind,17,vina_dock,29,-9.159,-11.421,-7.989,True,5,IQR
+VoxBind,18,vina_dock,28,-8.828,-9.63725,-7.89175,True,5,IQR
+VoxBind,19,vina_dock,27,-9.409,-11.7205,-8.366,True,5,IQR
+VoxBind,20,vina_dock,27,-10.567,-11.783999999999999,-8.419,True,5,IQR
+VoxBind,21,vina_dock,25,-11.613,-12.548,-9.821,True,5,IQR
+VoxBind,22,vina_dock,15,-12.35,-13.182500000000001,-11.1095,True,5,IQR
+VoxBind,23,vina_dock,14,-11.7745,-13.161249999999999,-10.19975,True,5,IQR
+VoxBind,24,vina_dock,9,-11.333,-12.601,-10.727,True,5,IQR
+VoxBind,25,vina_dock,13,-12.026,-12.358,-10.641,True,5,IQR
+VoxBind,26,vina_dock,11,-11.991,-13.2385,-11.527000000000001,True,5,IQR
+VoxBind,27,vina_dock,5,-13.411,-13.427,-12.753,True,5,IQR
+VoxBind,28,vina_dock,2,,,,False,5,IQR
+VoxBind,29,vina_dock,6,-11.9195,-13.46,-10.12175,True,5,IQR
+VoxBind,30,vina_dock,2,,,,False,5,IQR
+VoxBind,31,vina_dock,1,,,,False,5,IQR
+VoxBind,32,vina_dock,1,,,,False,5,IQR
+VoxBind,33,vina_dock,1,,,,False,5,IQR
+VoxBind,34,vina_dock,0,,,,False,5,IQR
+VoxBind,35,vina_dock,0,,,,False,5,IQR
+VoxBind,36,vina_dock,1,,,,False,5,IQR
+VoxBind,37,vina_dock,0,,,,False,5,IQR
+VoxBind,38,vina_dock,0,,,,False,5,IQR
+VoxBind,39,vina_dock,1,,,,False,5,IQR
+CoDE,12,vina_dock,10,-10.4595,-13.03025,-7.26825,True,5,IQR
+CoDE,13,vina_dock,20,-10.1235,-13.320250000000001,-8.52275,True,5,IQR
+CoDE,14,vina_dock,18,-10.7765,-13.2965,-9.73875,True,5,IQR
+CoDE,15,vina_dock,36,-10.747,-12.70425,-9.2045,True,5,IQR
+CoDE,16,vina_dock,15,-10.833,-12.493,-8.6875,True,5,IQR
+CoDE,17,vina_dock,15,-11.445,-13.013,-9.3575,True,5,IQR
+CoDE,18,vina_dock,16,-12.0765,-12.415500000000002,-11.312,True,5,IQR
+CoDE,19,vina_dock,12,-12.844000000000001,-13.865,-11.86775,True,5,IQR
+CoDE,20,vina_dock,13,-13.944,-16.09,-11.07,True,5,IQR
+CoDE,21,vina_dock,13,-13.657,-15.716,-11.476,True,5,IQR
+CoDE,22,vina_dock,8,-11.798,-14.07175,-9.8695,True,5,IQR
+CoDE,23,vina_dock,5,-13.616,-13.895,-9.815,True,5,IQR
+CoDE,24,vina_dock,3,,,,False,5,IQR
+CoDE,25,vina_dock,6,-18.442999999999998,-20.079250000000002,-14.70675,True,5,IQR
+CoDE,26,vina_dock,1,,,,False,5,IQR
+CoDE,27,vina_dock,2,,,,False,5,IQR
+CoDE,28,vina_dock,3,,,,False,5,IQR
+CoDE,29,vina_dock,1,,,,False,5,IQR
+CoDE,30,vina_dock,1,,,,False,5,IQR
+CoDE,31,vina_dock,0,,,,False,5,IQR
+CoDE,32,vina_dock,0,,,,False,5,IQR
+CoDE,33,vina_dock,0,,,,False,5,IQR
+CoDE,34,vina_dock,0,,,,False,5,IQR
+CoDE,35,vina_dock,0,,,,False,5,IQR
+CoDE,36,vina_dock,0,,,,False,5,IQR
+CoDE,37,vina_dock,0,,,,False,5,IQR
+CoDE,38,vina_dock,0,,,,False,5,IQR
+CoDE,39,vina_dock,0,,,,False,5,IQR
+TargetDiff,12,strain,52,1345.0945948793824,593.7938310273177,2907.7567691466847,True,5,IQR
+TargetDiff,13,strain,46,1042.1699466343584,647.6666846950501,3236.510672326854,True,5,IQR
+TargetDiff,14,strain,46,870.1443900556906,486.3803821655323,1762.4255745740777,True,5,IQR
+TargetDiff,15,strain,48,1079.1719666464905,521.3498406868357,2664.2960823665476,True,5,IQR
+TargetDiff,16,strain,19,1121.597174718536,635.3311345345713,2593.401445528997,True,5,IQR
+TargetDiff,17,strain,28,1263.0936815760924,636.5944700853972,2489.4422761978662,True,5,IQR
+TargetDiff,18,strain,10,1825.4798064990773,1092.1907233461748,2592.751720468691,True,5,IQR
+TargetDiff,19,strain,8,1359.3317092022476,460.57069192417765,1848.5835027404542,True,5,IQR
+TargetDiff,20,strain,3,,,,False,5,IQR
+TargetDiff,21,strain,7,883.5410784396258,604.5944106440243,3546.502411603693,True,5,IQR
+TargetDiff,22,strain,3,,,,False,5,IQR
+TargetDiff,23,strain,3,,,,False,5,IQR
+TargetDiff,24,strain,0,,,,False,5,IQR
+TargetDiff,25,strain,0,,,,False,5,IQR
+TargetDiff,26,strain,0,,,,False,5,IQR
+TargetDiff,27,strain,0,,,,False,5,IQR
+TargetDiff,28,strain,0,,,,False,5,IQR
+TargetDiff,29,strain,0,,,,False,5,IQR
+TargetDiff,30,strain,0,,,,False,5,IQR
+TargetDiff,31,strain,0,,,,False,5,IQR
+TargetDiff,32,strain,0,,,,False,5,IQR
+TargetDiff,33,strain,0,,,,False,5,IQR
+TargetDiff,34,strain,0,,,,False,5,IQR
+TargetDiff,35,strain,0,,,,False,5,IQR
+TargetDiff,36,strain,0,,,,False,5,IQR
+TargetDiff,37,strain,0,,,,False,5,IQR
+TargetDiff,38,strain,0,,,,False,5,IQR
+TargetDiff,39,strain,0,,,,False,5,IQR
+VoxBind,12,strain,11,194.4581624865264,93.04453274244901,1083.711499001865,True,5,IQR
+VoxBind,13,strain,17,758.65079728038,120.05007538992342,2903.2152509685475,True,5,IQR
+VoxBind,14,strain,27,269.57105881514525,110.97416424504647,1333.7258182350997,True,5,IQR
+VoxBind,15,strain,44,148.9171243362613,81.94072732076476,297.4081124979416,True,5,IQR
+VoxBind,16,strain,31,251.62641628698384,130.36083031166208,739.9201719389342,True,5,IQR
+VoxBind,17,strain,28,268.9474913564919,196.9191675232716,1110.3389900346583,True,5,IQR
+VoxBind,18,strain,28,306.27584371899684,168.25527631270577,1806.260528026002,True,5,IQR
+VoxBind,19,strain,24,357.25569824397394,203.09892985745583,702.5028718886557,True,5,IQR
+VoxBind,20,strain,27,375.6129367303742,162.45764849439854,2665.7549126079175,True,5,IQR
+VoxBind,21,strain,24,300.0774152730021,172.69363346168896,1073.7328151238873,True,5,IQR
+VoxBind,22,strain,15,436.06599504224766,143.22680583005402,1052.5639079945963,True,5,IQR
+VoxBind,23,strain,14,384.81791263645766,269.65993552888216,1940.5610312747717,True,5,IQR
+VoxBind,24,strain,9,957.9640688473174,681.1099270337362,2638.278450946106,True,5,IQR
+VoxBind,25,strain,13,382.3159271352831,218.6986286237702,775.5719823186391,True,5,IQR
+VoxBind,26,strain,11,1583.0970565836335,650.45020827195,3185.8749693647924,True,5,IQR
+VoxBind,27,strain,5,385.7638134063115,332.0275686367728,576.8027769688953,True,5,IQR
+VoxBind,28,strain,2,,,,False,5,IQR
+VoxBind,29,strain,6,837.4328875872628,586.4525820465433,1697.078863873972,True,5,IQR
+VoxBind,30,strain,1,,,,False,5,IQR
+VoxBind,31,strain,1,,,,False,5,IQR
+VoxBind,32,strain,1,,,,False,5,IQR
+VoxBind,33,strain,1,,,,False,5,IQR
+VoxBind,34,strain,0,,,,False,5,IQR
+VoxBind,35,strain,0,,,,False,5,IQR
+VoxBind,36,strain,1,,,,False,5,IQR
+VoxBind,37,strain,0,,,,False,5,IQR
+VoxBind,38,strain,0,,,,False,5,IQR
+VoxBind,39,strain,1,,,,False,5,IQR
+CoDE,12,strain,10,571.9320881784608,110.04177932802727,3499.564995033795,True,5,IQR
+CoDE,13,strain,17,172.45446349711946,116.08931835632386,321.13289116733057,True,5,IQR
+CoDE,14,strain,16,93.48183289785885,61.14441093114294,238.12059546082327,True,5,IQR
+CoDE,15,strain,35,267.7794287676654,125.96407236730121,1683.4811361402853,True,5,IQR
+CoDE,16,strain,15,298.5795996215386,168.99808090677124,1673.4520015411363,True,5,IQR
+CoDE,17,strain,15,269.71527612800014,220.7805146494305,658.9019887912643,True,5,IQR
+CoDE,18,strain,16,181.16713718169677,83.97132043040577,360.80279810974116,True,5,IQR
+CoDE,19,strain,11,411.9127552730188,141.90035146651644,4782.094623919635,True,5,IQR
+CoDE,20,strain,13,228.46856724056744,112.9188444319126,365.376644620377,True,5,IQR
+CoDE,21,strain,12,173.64869562212496,133.04078222379775,513.1569554488649,True,5,IQR
+CoDE,22,strain,8,396.91786967498024,173.5524205955973,637.2283057177596,True,5,IQR
+CoDE,23,strain,5,179.47511499887798,145.94396355546283,273.584186264509,True,5,IQR
+CoDE,24,strain,3,,,,False,5,IQR
+CoDE,25,strain,6,246.96099513355014,156.18278842313154,1096.9444182292993,True,5,IQR
+CoDE,26,strain,1,,,,False,5,IQR
+CoDE,27,strain,2,,,,False,5,IQR
+CoDE,28,strain,3,,,,False,5,IQR
+CoDE,29,strain,1,,,,False,5,IQR
+CoDE,30,strain,1,,,,False,5,IQR
+CoDE,31,strain,0,,,,False,5,IQR
+CoDE,32,strain,0,,,,False,5,IQR
+CoDE,33,strain,0,,,,False,5,IQR
+CoDE,34,strain,0,,,,False,5,IQR
+CoDE,35,strain,0,,,,False,5,IQR
+CoDE,36,strain,0,,,,False,5,IQR
+CoDE,37,strain,0,,,,False,5,IQR
+CoDE,38,strain,0,,,,False,5,IQR
+CoDE,39,strain,0,,,,False,5,IQR
+TargetDiff,12,clashes,53,12.0,7.0,19.0,True,5,IQR
+TargetDiff,13,clashes,48,13.0,7.75,18.0,True,5,IQR
+TargetDiff,14,clashes,46,10.0,7.0,16.0,True,5,IQR
+TargetDiff,15,clashes,49,10.0,6.0,14.0,True,5,IQR
+TargetDiff,16,clashes,20,13.5,10.5,25.25,True,5,IQR
+TargetDiff,17,clashes,31,13.0,8.0,21.5,True,5,IQR
+TargetDiff,18,clashes,10,12.0,8.75,15.5,True,5,IQR
+TargetDiff,19,clashes,8,17.5,10.5,27.0,True,5,IQR
+TargetDiff,20,clashes,3,,,,False,5,IQR
+TargetDiff,21,clashes,7,28.0,18.5,36.0,True,5,IQR
+TargetDiff,22,clashes,3,,,,False,5,IQR
+TargetDiff,23,clashes,3,,,,False,5,IQR
+TargetDiff,24,clashes,0,,,,False,5,IQR
+TargetDiff,25,clashes,1,,,,False,5,IQR
+TargetDiff,26,clashes,0,,,,False,5,IQR
+TargetDiff,27,clashes,0,,,,False,5,IQR
+TargetDiff,28,clashes,0,,,,False,5,IQR
+TargetDiff,29,clashes,0,,,,False,5,IQR
+TargetDiff,30,clashes,0,,,,False,5,IQR
+TargetDiff,31,clashes,0,,,,False,5,IQR
+TargetDiff,32,clashes,0,,,,False,5,IQR
+TargetDiff,33,clashes,0,,,,False,5,IQR
+TargetDiff,34,clashes,0,,,,False,5,IQR
+TargetDiff,35,clashes,0,,,,False,5,IQR
+TargetDiff,36,clashes,0,,,,False,5,IQR
+TargetDiff,37,clashes,0,,,,False,5,IQR
+TargetDiff,38,clashes,0,,,,False,5,IQR
+TargetDiff,39,clashes,0,,,,False,5,IQR
+VoxBind,12,clashes,11,3.0,3.0,6.0,True,5,IQR
+VoxBind,13,clashes,18,8.0,5.25,11.0,True,5,IQR
+VoxBind,14,clashes,28,6.0,3.0,10.25,True,5,IQR
+VoxBind,15,clashes,45,7.0,4.0,10.0,True,5,IQR
+VoxBind,16,clashes,31,7.0,4.5,10.0,True,5,IQR
+VoxBind,17,clashes,28,5.5,4.0,9.0,True,5,IQR
+VoxBind,18,clashes,28,6.0,3.0,11.25,True,5,IQR
+VoxBind,19,clashes,27,8.0,7.0,13.0,True,5,IQR
+VoxBind,20,clashes,27,7.0,5.0,10.5,True,5,IQR
+VoxBind,21,clashes,25,8.0,5.0,14.0,True,5,IQR
+VoxBind,22,clashes,15,9.0,6.5,12.5,True,5,IQR
+VoxBind,23,clashes,14,13.5,10.25,21.5,True,5,IQR
+VoxBind,24,clashes,9,12.0,9.0,17.0,True,5,IQR
+VoxBind,25,clashes,13,13.0,6.0,15.0,True,5,IQR
+VoxBind,26,clashes,11,13.0,10.0,23.5,True,5,IQR
+VoxBind,27,clashes,5,23.0,14.0,27.0,True,5,IQR
+VoxBind,28,clashes,2,,,,False,5,IQR
+VoxBind,29,clashes,6,15.5,5.75,39.5,True,5,IQR
+VoxBind,30,clashes,2,,,,False,5,IQR
+VoxBind,31,clashes,1,,,,False,5,IQR
+VoxBind,32,clashes,1,,,,False,5,IQR
+VoxBind,33,clashes,1,,,,False,5,IQR
+VoxBind,34,clashes,0,,,,False,5,IQR
+VoxBind,35,clashes,0,,,,False,5,IQR
+VoxBind,36,clashes,1,,,,False,5,IQR
+VoxBind,37,clashes,0,,,,False,5,IQR
+VoxBind,38,clashes,0,,,,False,5,IQR
+VoxBind,39,clashes,1,,,,False,5,IQR
+CoDE,12,clashes,10,5.5,3.25,7.5,True,5,IQR
+CoDE,13,clashes,17,5.0,4.0,9.0,True,5,IQR
+CoDE,14,clashes,16,7.0,4.5,9.25,True,5,IQR
+CoDE,15,clashes,35,6.0,4.0,12.0,True,5,IQR
+CoDE,16,clashes,15,7.0,3.0,9.5,True,5,IQR
+CoDE,17,clashes,15,5.0,4.5,7.0,True,5,IQR
+CoDE,18,clashes,16,8.0,6.75,10.0,True,5,IQR
+CoDE,19,clashes,12,3.5,1.75,6.25,True,5,IQR
+CoDE,20,clashes,13,10.0,6.0,11.0,True,5,IQR
+CoDE,21,clashes,13,9.0,6.0,12.0,True,5,IQR
+CoDE,22,clashes,8,7.0,6.25,7.5,True,5,IQR
+CoDE,23,clashes,5,6.0,5.0,7.0,True,5,IQR
+CoDE,24,clashes,3,,,,False,5,IQR
+CoDE,25,clashes,6,7.0,5.25,8.0,True,5,IQR
+CoDE,26,clashes,1,,,,False,5,IQR
+CoDE,27,clashes,2,,,,False,5,IQR
+CoDE,28,clashes,3,,,,False,5,IQR
+CoDE,29,clashes,1,,,,False,5,IQR
+CoDE,30,clashes,1,,,,False,5,IQR
+CoDE,31,clashes,0,,,,False,5,IQR
+CoDE,32,clashes,0,,,,False,5,IQR
+CoDE,33,clashes,0,,,,False,5,IQR
+CoDE,34,clashes,0,,,,False,5,IQR
+CoDE,35,clashes,0,,,,False,5,IQR
+CoDE,36,clashes,0,,,,False,5,IQR
+CoDE,37,clashes,0,,,,False,5,IQR
+CoDE,38,clashes,0,,,,False,5,IQR
+CoDE,39,clashes,0,,,,False,5,IQR
+TargetDiff,12,pb_valid,63,23.809523809523807,14.993783678290606,35.635660109696865,True,5,95% Wilson
+TargetDiff,13,pb_valid,54,48.148148148148145,35.39397274661188,61.14829980187293,True,5,95% Wilson
+TargetDiff,14,pb_valid,56,42.857142857142854,30.768962683938238,55.86237926918696,True,5,95% Wilson
+TargetDiff,15,pb_valid,55,38.18181818181819,26.5159542588938,51.390779767510075,True,5,95% Wilson
+TargetDiff,16,pb_valid,25,48.0,30.031285954112974,66.50148304964321,True,5,95% Wilson
+TargetDiff,17,pb_valid,37,40.54054054054054,26.346518192014283,56.51403526977064,True,5,95% Wilson
+TargetDiff,18,pb_valid,13,23.076923076923077,8.179528718498569,50.256375946727495,True,5,95% Wilson
+TargetDiff,19,pb_valid,9,33.33333333333333,12.05838183869109,64.57978644196037,True,5,95% Wilson
+TargetDiff,20,pb_valid,5,20.0,3.6224108632430143,62.446537023747474,True,5,95% Wilson
+TargetDiff,21,pb_valid,7,42.857142857142854,15.821985525146975,74.95416354723427,True,5,95% Wilson
+TargetDiff,22,pb_valid,3,,,,False,5,95% Wilson
+TargetDiff,23,pb_valid,3,,,,False,5,95% Wilson
+TargetDiff,24,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,25,pb_valid,1,,,,False,5,95% Wilson
+TargetDiff,26,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,27,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,28,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,29,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,30,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,31,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,32,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,33,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,34,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,35,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,36,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,37,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,38,pb_valid,0,,,,False,5,95% Wilson
+TargetDiff,39,pb_valid,0,,,,False,5,95% Wilson
+VoxBind,12,pb_valid,11,72.72727272727273,43.43546988238708,90.2539407099751,True,5,95% Wilson
+VoxBind,13,pb_valid,19,52.63157894736842,31.70780924511316,72.67019483882042,True,5,95% Wilson
+VoxBind,14,pb_valid,30,66.66666666666666,48.780051644543846,80.76950191632386,True,5,95% Wilson
+VoxBind,15,pb_valid,48,79.16666666666666,65.74109872738207,88.2697270420944,True,5,95% Wilson
+VoxBind,16,pb_valid,32,84.375,68.2458504024696,93.1355797174943,True,5,95% Wilson
+VoxBind,17,pb_valid,29,72.41379310344827,54.282867583134056,85.30124489791204,True,5,95% Wilson
+VoxBind,18,pb_valid,28,60.71428571428571,42.40904429659717,76.4343134584204,True,5,95% Wilson
+VoxBind,19,pb_valid,27,59.25925925925925,40.72670096806468,75.48524292560444,True,5,95% Wilson
+VoxBind,20,pb_valid,27,62.96296296296296,44.22923441210239,78.4674870390344,True,5,95% Wilson
+VoxBind,21,pb_valid,25,72.0,52.423394809638424,85.71614614904344,True,5,95% Wilson
+VoxBind,22,pb_valid,15,80.0,54.81455128483065,92.95245065301843,True,5,95% Wilson
+VoxBind,23,pb_valid,14,50.0,26.799202452413635,73.20079754758638,True,5,95% Wilson
+VoxBind,24,pb_valid,9,33.33333333333333,12.05838183869109,64.57978644196037,True,5,95% Wilson
+VoxBind,25,pb_valid,13,69.23076923076923,42.36934318054904,87.31929634428948,True,5,95% Wilson
+VoxBind,26,pb_valid,11,54.54545454545454,28.009153740932202,78.72872837754024,True,5,95% Wilson
+VoxBind,27,pb_valid,5,60.0,23.07242812760128,88.2379225767352,True,5,95% Wilson
+VoxBind,28,pb_valid,2,,,,False,5,95% Wilson
+VoxBind,29,pb_valid,6,50.0,18.76163064826506,81.23836935173495,True,5,95% Wilson
+VoxBind,30,pb_valid,2,,,,False,5,95% Wilson
+VoxBind,31,pb_valid,1,,,,False,5,95% Wilson
+VoxBind,32,pb_valid,1,,,,False,5,95% Wilson
+VoxBind,33,pb_valid,1,,,,False,5,95% Wilson
+VoxBind,34,pb_valid,0,,,,False,5,95% Wilson
+VoxBind,35,pb_valid,0,,,,False,5,95% Wilson
+VoxBind,36,pb_valid,1,,,,False,5,95% Wilson
+VoxBind,37,pb_valid,0,,,,False,5,95% Wilson
+VoxBind,38,pb_valid,0,,,,False,5,95% Wilson
+VoxBind,39,pb_valid,1,,,,False,5,95% Wilson
+CoDE,12,pb_valid,10,60.0,31.267376973365824,83.18196702937638,True,5,95% Wilson
+CoDE,13,pb_valid,20,85.0,63.95811352592431,94.76312541037835,True,5,95% Wilson
+CoDE,14,pb_valid,18,83.33333333333334,60.77796189608428,94.16342319413856,True,5,95% Wilson
+CoDE,15,pb_valid,36,69.44444444444444,53.14372714948966,81.99554840517008,True,5,95% Wilson
+CoDE,16,pb_valid,15,60.0,35.7468301206246,80.17550385865842,True,5,95% Wilson
+CoDE,17,pb_valid,15,60.0,35.7468301206246,80.17550385865842,True,5,95% Wilson
+CoDE,18,pb_valid,16,75.0,50.50168346449122,89.81793250878695,True,5,95% Wilson
+CoDE,19,pb_valid,12,41.66666666666667,19.326031365875664,68.04886874504503,True,5,95% Wilson
+CoDE,20,pb_valid,13,84.61538461538461,57.76536898051745,95.67418216419186,True,5,95% Wilson
+CoDE,21,pb_valid,13,46.15384615384615,23.206067809538304,70.85620428549399,True,5,95% Wilson
+CoDE,22,pb_valid,8,87.5,52.91118177871464,97.75825085499433,True,5,95% Wilson
+CoDE,23,pb_valid,5,100.0,56.551753521682514,100.0,True,5,95% Wilson
+CoDE,24,pb_valid,3,,,,False,5,95% Wilson
+CoDE,25,pb_valid,6,100.0,60.96657120978346,100.0,True,5,95% Wilson
+CoDE,26,pb_valid,1,,,,False,5,95% Wilson
+CoDE,27,pb_valid,2,,,,False,5,95% Wilson
+CoDE,28,pb_valid,3,,,,False,5,95% Wilson
+CoDE,29,pb_valid,1,,,,False,5,95% Wilson
+CoDE,30,pb_valid,1,,,,False,5,95% Wilson
+CoDE,31,pb_valid,0,,,,False,5,95% Wilson
+CoDE,32,pb_valid,0,,,,False,5,95% Wilson
+CoDE,33,pb_valid,0,,,,False,5,95% Wilson
+CoDE,34,pb_valid,0,,,,False,5,95% Wilson
+CoDE,35,pb_valid,0,,,,False,5,95% Wilson
+CoDE,36,pb_valid,0,,,,False,5,95% Wilson
+CoDE,37,pb_valid,0,,,,False,5,95% Wilson
+CoDE,38,pb_valid,0,,,,False,5,95% Wilson
+CoDE,39,pb_valid,0,,,,False,5,95% Wilson

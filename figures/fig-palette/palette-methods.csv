@@ -1,0 +1,18 @@
+method,color_hex,highlight_hex,hatch,hatch_color,legend_label
+Reference ligand,#B4B8BE,#A2A8AD,,,Reference ligand
+AR,#435C91,#2F4472,,,AR
+Pocket2Mol,#9CCFDF,#6FB3C8,,,Pocket2Mol
+DiffSBDD,#A98BE3,#8E63CF,,,DiffSBDD
+TargetDiff,#C878D6,#A950B7,,,TargetDiff
+DecompDiff,#F08EAE,#D9638D,,,DecompDiff
+FuncBind,#E8C86A,#C9A947,,,FuncBind
+VoxBind,#FFB377,#FF913A,,,VoxBind$_{\sigma=0.9}$
+CoDE,#8092F6,#4761F2,,,CoDE
+CoE,#7DCE96,#4BB572,,,CoE
+DeepDTA,#58BDB8,#329B96,,,DeepDTA
+ProFSA,#8D76CF,#7450BC,,,ProFSA
+Nesso-1,#E78E8D,#D85B56,,,Nesso-1
+Ours v2,#FFFFFF,#FFFFFF,///,#000000,Ours v2
+FuncBind ft 3.17M,#FFFFFF,#FFFFFF,///,#000000,FuncBind ft 3.17M
+FuncBind ft 8.21M,#FFFFFF,#FFFFFF,///,#000000,FuncBind ft 8.21M
+FuncBind ft 26.1M,#FFFFFF,#FFFFFF,///,#000000,FuncBind ft 26.1M

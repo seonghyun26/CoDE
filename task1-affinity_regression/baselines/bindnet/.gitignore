@@ -1,0 +1,17 @@
+# BindNet baseline — track code + README, ignore heavy/derived artifacts.
+__pycache__/
+*.pyc
+*.so
+*.c                       # cython algos.pyx compiled output
+# built data + checkpoints + tmp + logs (regenerable)
+_edrscc/data/
+_edrscc/data_smoke/
+_edrscc/results/
+_edrscc/tmp/
+_edrscc/logs/
+weights/
+tmp/
+*.pt
+*.npy
+# upstream repo's own large data
+data/BioLip/lmdb/

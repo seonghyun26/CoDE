@@ -1,0 +1,4 @@
+defaults: [_base, _self_]
+name: 261009_ab7v2p1_clean_coe
+condition: atomblob
+pretrain: {experiment: ab7v2p1_clean_coe, gpus: 0-3, overrides: [bsz=8, accum_steps=4]}

@@ -1,0 +1,19 @@
+name: ???
+run_dir: null
+epoch: best
+condition: ???
+features_args: []
+pretrain: null
+
+readouts:
+  - {name: mean, pool: mean, head: default}
+  - {name: max, pool: max, head: default}
+  - {name: meanstd, pool: meanstd, head: default}
+  - {name: groupmean, pool: groupmean, head: default}
+  - {name: groupstats, pool: groupstats, head: default}
+
+heads:
+  default: {hidden: 128, n_layers: 2, dropout: 0.1, lr: 1.0e-3, batch_size: 64, weight_decay: 1.0e-4,
+            max_epochs: 200, patience: 30, standardize: false, probe_loss: mse, aux_weight: 1.0}
+  regularized: {hidden: 128, n_layers: 3, dropout: 0.5, lr: 3.0e-4, batch_size: 256, weight_decay: 1.0e-4,
+                max_epochs: 200, patience: 30, standardize: true, probe_loss: mse, aux_weight: 1.0}

@@ -1,0 +1,3 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+coe_scratch,CoE scratch,recorded,lp_edrscc_v2,FULL,1320,5,0.5633,0.0228,0.5530,0.0115,1.5243,0.0577
+coe_scratch,CoE scratch,recorded,lp_edrscc_v2,CASF-clean,92,5,0.6100,0.0484,0.5813,0.0437,1.7119,0.1303

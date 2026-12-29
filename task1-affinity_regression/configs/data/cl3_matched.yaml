@@ -1,0 +1,19 @@
+name: cl3_matched
+
+splits:
+  - lp_edrscc_v2_cl123
+  - lp_edrscc_v2_cl123_ID60
+  - lp_edrscc_v2_cl123_ID30
+
+test_sets:
+  lp_edrscc_v2_cl123:
+    CL3: null
+  lp_edrscc_v2_cl123_ID60:
+    CL3-ID60: cl123_test_novel60_cohort.csv
+  lp_edrscc_v2_cl123_ID30:
+    CL3-ID30: cl123_test_novel30_cohort.csv
+
+select_split: lp_edrscc_v2_cl123
+seeds: 5
+select_seeds: 5
+drop_covalent: true

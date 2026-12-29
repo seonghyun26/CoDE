@@ -1,0 +1,7 @@
+defaults: [_base, _self_]
+name: 261106_ab7v2p1_clean_ID30
+condition: atomblob_density_gradmag
+pretrain:
+  experiment: ab7v2p1_clean
+  gpus: 0-3
+  overrides: [dset=CoDE_pretrain_v1_ID30]

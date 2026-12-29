@@ -1,0 +1,7 @@
+defaults: [_base, _self_]
+name: 260910_cdg_100m_v2_densitydrop075
+run_dir: exps/pretrain/260910_cdg_100m_v2_densitydrop075
+epoch: 25
+condition: atomblob_density_gradmag
+features_args: [--mask_density]
+readouts: [{name: mean, pool: mean, head: default}]

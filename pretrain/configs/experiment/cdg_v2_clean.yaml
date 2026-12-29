@@ -1,0 +1,14 @@
+# @package _global_
+defaults:
+  - override /dset: CoDE_pretrain_v1
+  - override /model: v2
+  - override /mae: invfreq
+  - override /mask: atom_biased
+
+exp_name: cdg_v2_clean
+wandb_tags: [pretrain, cdg, 100m, v2, mask075, atombias, atomblob7, CoDE_pretrain_v1, clean]
+num_epochs: 100
+bsz: 4
+accum_steps: 8
+seed: 42
+mae: {ckpt_every: 5, val_every: 1}

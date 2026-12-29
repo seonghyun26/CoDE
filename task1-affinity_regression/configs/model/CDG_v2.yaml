@@ -1,0 +1,5 @@
+defaults: [_base, _self_]
+name: CDG_v2
+run_dir: model/CDG_v2
+epoch: 25
+condition: atomblob_density_gradmag

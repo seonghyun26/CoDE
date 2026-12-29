@@ -1,0 +1,15 @@
+# @package _global_
+defaults:
+  - cdg_v2_clean
+  - override /dset: CoDE_pretrain_v1_ID30
+  - _self_
+
+exp_name: cdg_v2_clean_coe_ID30
+input_mode: atomblob
+with_gradmag: false
+model:
+  input_mode: atomblob
+  with_gradmag: false
+  n_in_channels: 11
+  channel_groups: [7, 4]
+wandb_tags: [pretrain, cdg, 100m, v2, mask075, atombias, atomblob7, CoDE_pretrain_v1_ID30, clean, ID30, coe, table2]

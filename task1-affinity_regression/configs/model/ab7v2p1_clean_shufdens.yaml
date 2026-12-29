@@ -1,0 +1,6 @@
+defaults: [_base, _self_]
+name: 261009_ab7v2p1_clean_shufdens0
+run_dir: exps/pretrain/261009_ab7v2p1_clean
+condition: atomblob_density_gradmag
+features_args: [--shuffle_density, 0]
+readouts: [{name: mean, pool: mean, head: default}]

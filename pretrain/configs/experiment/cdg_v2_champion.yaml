@@ -1,0 +1,12 @@
+# @package _global_
+defaults:
+  - override /dset: cdgv2
+  - override /model: v2
+  - override /mae: invfreq
+  - override /mask: atom_biased
+
+exp_name: cdg_v2_champion
+wandb_tags: [pretrain, cdg, 100m, v2, mask075, atombias, atomblob7, champion]
+num_epochs: 25
+bsz: 4
+accum_steps: 8

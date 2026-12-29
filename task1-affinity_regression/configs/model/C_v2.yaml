@@ -1,0 +1,5 @@
+defaults: [_base, _self_]
+name: C_v2
+run_dir: model/C_v2
+epoch: 20
+condition: atomblob

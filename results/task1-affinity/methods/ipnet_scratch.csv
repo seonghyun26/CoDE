@@ -1,0 +1,15 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+ipnet_scratch,IPNet (scratch),recorded,lp_edrscc_v2,FULL,1320,5,0.5934,0.0218,0.5691,0.0241,1.4374,0.0413
+ipnet_scratch,IPNet (scratch),recorded,lp_edrscc_v2,CASF-clean,92,3,0.5684,0.0240,0.5480,0.0161,1.7139,0.0285
+ipnet_scratch,IPNet (scratch),recorded,lp_edrscc_v2_cl1,CL1,1166,5,0.6030,0.0102,0.5673,0.0096,1.4245,0.0144
+ipnet_scratch,IPNet (scratch),recorded,lp_edrscc_v2_cl12,CL2,1149,5,0.6095,0.0225,0.5777,0.0202,1.4061,0.0334
+ipnet_scratch,IPNet (scratch),recorded,lp_edrscc_v2_cl123,CL3,733,5,0.5557,0.0315,0.5265,0.0198,1.4398,0.0366
+ipnet_scratch,IPNet (scratch),evaluated,lp_edrscc_v2,FULL,1320,3,0.5806,0.0146,0.5497,0.0189,1.4665,0.0241
+ipnet_scratch,IPNet (scratch),evaluated,lp_edrscc_v2,CASF-clean,92,3,0.5684,0.0240,0.5480,0.0161,1.7139,0.0285
+ipnet_scratch,IPNet (scratch),evaluated,lp_edrscc_v2,CASF-nontrain,124,3,0.5950,0.0159,0.5879,0.0092,1.6659,0.0235
+ipnet_scratch,IPNet (scratch),evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.5625,0.0068,0.5304,0.0019,1.4355,0.0102
+ipnet_scratch,IPNet (scratch),evaluated,lp_edrscc_v2_cl123,CL3-ID30,262,5,0.4767,0.0105,0.4455,0.0049,1.6857,0.0115
+ipnet_scratch,IPNet (scratch),evaluated,lp_edrscc_v2_cl123,CL3-ID60,454,5,0.5441,0.0060,0.5184,0.0102,1.5325,0.0097
+ipnet_scratch,IPNet (scratch),evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.5396,0.0276,0.5152,0.0153,1.4755,0.0379
+ipnet_scratch,IPNet (scratch),evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID30,262,5,0.4973,0.0340,0.4663,0.0209,1.6662,0.0437
+ipnet_scratch,IPNet (scratch),evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID60,454,5,0.5476,0.0219,0.5214,0.0125,1.5389,0.0361

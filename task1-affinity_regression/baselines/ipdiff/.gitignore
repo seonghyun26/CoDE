@@ -1,0 +1,12 @@
+# Generated features, checkpoints, logs, and evaluation outputs
+_edrscc/*.pt
+_edrscc/*.log
+pretrained_models/
+outputs/
+results/
+checkpoints/
+logs/
+
+**/__pycache__/
+*.py[cod]
+.DS_Store

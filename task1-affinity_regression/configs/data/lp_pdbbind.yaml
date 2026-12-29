@@ -1,0 +1,26 @@
+name: lp_pdbbind
+
+splits:
+  - lp_edrscc_v2
+  - lp_edrscc_v2_cl1
+  - lp_edrscc_v2_cl12
+  - lp_edrscc_v2_cl123
+
+test_sets:
+  lp_edrscc_v2:
+    FULL: null
+    CASF-nontrain: casf2016_nontrain_cohort.csv
+    CASF-clean: casf2016_clean_cohort.csv
+  lp_edrscc_v2_cl1:
+    CL1: null
+  lp_edrscc_v2_cl12:
+    CL2: null
+  lp_edrscc_v2_cl123:
+    CL3: null
+    CL3-ID60: cl123_test_novel60_cohort.csv
+    CL3-ID30: cl123_test_novel30_cohort.csv
+
+seeds: 5
+select_seeds: 5
+select_split: lp_edrscc_v2_cl123
+drop_covalent: true

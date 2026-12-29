@@ -1,0 +1,58 @@
+defaults:
+  - dset: CoDE_pretrain_v1
+  - model: v1
+  - mae: invfreq
+  - mask: uniform
+  - vox: default
+  - override hydra/job_logging: custom
+  - _self_
+
+debug: false
+wandb: false
+wandb_tags: []
+wandb_entity: null
+num_workers: 6
+prefetch_factor: 2
+resume: null
+resume_epoch: null
+exp_dir: ../exps/pretrain
+exp_name: ???
+output_dir: null
+
+seed: 42
+num_epochs: 100
+aug: true
+bsz: 8
+accum_steps: 8
+lr: 1e-4
+wd: 5e-2
+
+amp:
+  enabled: true
+  dtype: bf16
+channels_last: false
+optimizer:
+  fused: false
+ema:
+  foreach: false
+compile:
+  enabled: true
+  backend: inductor
+  mode: default
+  fullgraph: false
+  dynamic: false
+
+hydra:
+  run:
+    dir: ./${exp_dir}/${exp_name}
+  job:
+    config:
+      override_dirname:
+        kv_sep: ""
+        item_sep: "_"
+        exclude_keys: [
+            "exp_dir", "lr", vox.grid_dim, "wd", "resume", "resume_epoch", "wandb",
+            "num_workers", "exp_name", "output_dir", "out_dir",
+            "bsz", "accum_steps", "seed", "num_epochs", "aug", "pocket_radius",
+            "grid_dim", "debug"
+]

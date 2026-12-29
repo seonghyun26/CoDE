@@ -1,0 +1,32 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+code,CoDE,recorded,lp_edrscc_v2,FULL,1320,,0.6541,0.0049,0.6412,0.0040,1.3640,0.0125
+code,CoDE,recorded,lp_edrscc_v2,CASF-clean,92,5,0.7197,0.0245,0.6835,0.0241,1.4347,0.0389
+code,CoDE,recorded,lp_edrscc_v2_cl1,CL1,1166,3,0.6713,0.0018,0.6518,0.0012,1.3800,0.0539
+code,CoDE,recorded,lp_edrscc_v2_cl12,CL2,1149,3,0.6709,0.0020,0.6499,0.0014,1.3363,0.0220
+code,CoDE,recorded,lp_edrscc_v2_cl123,CL3,733,,0.6667,0.0045,0.6379,0.0061,1.3140,0.0165
+code,"CoDE (100M, ID30 corpus, e50)",evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.6132,0.0016,0.5953,0.0005,1.3963,0.0210
+code,"CoDE (100M, ID30 corpus, e50)",evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.5897,0.0026,0.5727,0.0021,1.4597,0.0322
+code,"CoDE (100M, clean corpus)",evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.6200,0.0017,0.5952,0.0005,1.3824,0.0310
+code,"CoDE (100M, clean corpus)",evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.6040,0.0017,0.5825,0.0015,1.4024,0.0269
+code,"CoDE (100M, clean corpus, e50)",evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.6170,0.0007,0.5862,0.0009,1.3861,0.0288
+code,"CoDE (100M, clean corpus, e50)",evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.6031,0.0014,0.5746,0.0009,1.4121,0.0234
+code,CoDE (41.5M clean),evaluated,lp_edrscc_v2,FULL,1320,5,0.6357,0.0028,0.6078,0.0008,1.4707,0.0459
+code,CoDE (41.5M clean),evaluated,lp_edrscc_v2,CASF-clean,92,5,0.7004,0.0055,0.6582,0.0040,1.6634,0.0646
+code,CoDE (41.5M clean),evaluated,lp_edrscc_v2,CASF-nontrain,124,5,0.7017,0.0028,0.6600,0.0010,1.6798,0.0728
+code,CoDE (41.5M clean),evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.6278,0.0021,0.5949,0.0012,1.3522,0.0064
+code,CoDE (41.5M clean),evaluated,lp_edrscc_v2_cl123,CL3-ID30,262,5,0.6215,0.0021,0.5949,0.0017,1.4942,0.0051
+code,CoDE (41.5M clean),evaluated,lp_edrscc_v2_cl123,CL3-ID60,454,5,0.6298,0.0022,0.5978,0.0017,1.4179,0.0062
+code,CoDE (41.5M clean),evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.6164,0.0013,0.5867,0.0026,1.3714,0.0163
+code,CoDE (41.5M clean),evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID30,262,5,0.6139,0.0024,0.5939,0.0015,1.5083,0.0126
+code,CoDE (41.5M clean),evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID60,454,5,0.6207,0.0033,0.5940,0.0020,1.4341,0.0162
+code,"CoDE (41.5M, ID30 corpus)",evaluated,lp_edrscc_v2,FULL,1320,5,0.6452,0.0015,0.6207,0.0022,1.4184,0.0855
+code,"CoDE (41.5M, ID30 corpus)",evaluated,lp_edrscc_v2,CASF-clean,92,5,0.6972,0.0065,0.6659,0.0054,1.5724,0.1070
+code,"CoDE (41.5M, ID30 corpus)",evaluated,lp_edrscc_v2,CASF-nontrain,124,5,0.7126,0.0036,0.6826,0.0024,1.5639,0.1218
+code,"CoDE (41.5M, ID30 corpus)",evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.6206,0.0019,0.5910,0.0008,1.3863,0.0210
+code,"CoDE (41.5M, ID30 corpus)",evaluated,lp_edrscc_v2_cl123,CL3-ID30,262,5,0.6125,0.0015,0.5792,0.0017,1.5197,0.0103
+code,"CoDE (41.5M, ID30 corpus)",evaluated,lp_edrscc_v2_cl123,CL3-ID60,454,5,0.6241,0.0016,0.5875,0.0011,1.4495,0.0195
+code,"CoDE (41.5M, ID30 corpus)",evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.6097,0.0017,0.5808,0.0009,1.3861,0.0207
+code,"CoDE (41.5M, ID30 corpus)",evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID30,262,5,0.6049,0.0018,0.5750,0.0014,1.5215,0.0122
+code,"CoDE (41.5M, ID30 corpus)",evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID60,454,5,0.6188,0.0011,0.5836,0.0021,1.4435,0.0192
+code,"CoDE (CDG-v2, 100M)",evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.6441,0.0018,0.6217,0.0024,1.3691,0.0368
+code,"CoDE (CDG-v2, 100M)",evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.6228,0.0021,0.6029,0.0020,1.4207,0.0352

@@ -1,0 +1,6 @@
+defaults: [_base, _self_]
+name: cdg_v2_clean_coe
+condition: atomblob
+pretrain:
+  experiment: cdg_v2_clean_coe
+  gpus: 0-3

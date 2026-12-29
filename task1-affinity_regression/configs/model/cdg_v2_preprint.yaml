@@ -1,0 +1,7 @@
+defaults: [_base, _self_]
+name: 261109_cdg_v2_preprint
+condition: atomblob_density_gradmag
+pretrain:
+  experiment: cdg_v2_champion
+  gpus: 0-3
+  overrides: [num_epochs=100, mae.ckpt_every=5, mae.val_every=1, seed=42]

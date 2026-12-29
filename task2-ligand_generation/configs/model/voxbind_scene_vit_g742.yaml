@@ -1,0 +1,19 @@
+model_name: voxbind
+n_channels: 32
+ch_mults: [1, 2, 2, 4]
+is_attn: [False, False, True, True]
+n_blocks: 2
+n_groups: 16
+dropout: .1
+
+with_density: true
+density_encoder_type: scene_vit
+density_vit:
+  patch: 8
+  dim: 512
+  depth: 12
+  heads: 8
+  mlp_ratio: 4
+  dropout: 0.1
+density_pretrained_path: ../exps/pretrain/260623_ar_cvit_c1_g742/checkpoint_e0099.pth.tar
+density_freeze: true

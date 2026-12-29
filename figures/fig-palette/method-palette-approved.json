@@ -1,0 +1,115 @@
+{
+  "_note": "Reconstructed 2026-11-07 from fig-palette/palette-methods.csv, which _parts/fig_palette/methods.py writes FROM this file (same field order), after the original JSON was found missing from the checkout. Colours are unchanged.",
+  "rows": [
+    {
+      "method": "Reference ligand",
+      "color": "#B4B8BE",
+      "highlight": "#A2A8AD",
+      "label": "Reference ligand"
+    },
+    {
+      "method": "AR",
+      "color": "#435C91",
+      "highlight": "#2F4472",
+      "label": "AR"
+    },
+    {
+      "method": "Pocket2Mol",
+      "color": "#9CCFDF",
+      "highlight": "#6FB3C8",
+      "label": "Pocket2Mol"
+    },
+    {
+      "method": "DiffSBDD",
+      "color": "#A98BE3",
+      "highlight": "#8E63CF",
+      "label": "DiffSBDD"
+    },
+    {
+      "method": "TargetDiff",
+      "color": "#C878D6",
+      "highlight": "#A950B7",
+      "label": "TargetDiff"
+    },
+    {
+      "method": "DecompDiff",
+      "color": "#F08EAE",
+      "highlight": "#D9638D",
+      "label": "DecompDiff"
+    },
+    {
+      "method": "FuncBind",
+      "color": "#E8C86A",
+      "highlight": "#C9A947",
+      "label": "FuncBind"
+    },
+    {
+      "method": "VoxBind",
+      "color": "#FFB377",
+      "highlight": "#FF913A",
+      "label": "VoxBind$_{\\sigma=0.9}$"
+    },
+    {
+      "method": "CoDE",
+      "color": "#8092F6",
+      "highlight": "#4761F2",
+      "label": "CoDE"
+    },
+    {
+      "method": "CoE",
+      "color": "#7DCE96",
+      "highlight": "#4BB572",
+      "label": "CoE"
+    },
+    {
+      "method": "DeepDTA",
+      "color": "#58BDB8",
+      "highlight": "#329B96",
+      "label": "DeepDTA"
+    },
+    {
+      "method": "ProFSA",
+      "color": "#8D76CF",
+      "highlight": "#7450BC",
+      "label": "ProFSA"
+    },
+    {
+      "method": "Nesso-1",
+      "color": "#E78E8D",
+      "highlight": "#D85B56",
+      "label": "Nesso-1"
+    },
+    {
+      "method": "Ours v2",
+      "color": "#FFFFFF",
+      "highlight": "#FFFFFF",
+      "label": "Ours v2",
+      "hatch": "///",
+      "hatch_color": "#000000"
+    },
+    {
+      "method": "FuncBind ft 3.17M",
+      "color": "#FFFFFF",
+      "highlight": "#FFFFFF",
+      "label": "FuncBind ft 3.17M",
+      "hatch": "///",
+      "hatch_color": "#000000"
+    },
+    {
+      "method": "FuncBind ft 8.21M",
+      "color": "#FFFFFF",
+      "highlight": "#FFFFFF",
+      "label": "FuncBind ft 8.21M",
+      "hatch": "///",
+      "hatch_color": "#000000"
+    },
+    {
+      "method": "FuncBind ft 26.1M",
+      "color": "#FFFFFF",
+      "highlight": "#FFFFFF",
+      "label": "FuncBind ft 26.1M",
+      "hatch": "///",
+      "hatch_color": "#000000"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+dset_name: crossdocked_xray
+data_dir: ../dataset/data
+data_file: pretrain/data_train_plinder_v2p1_atomblob7.pt
+crops_dir: ''
+ccp4_dir: ../dataset/data/ccp4
+resample_dir: ../dataset/data/pretrain/xray_resample_plinder_v2p1
+box_path: ../dataset/data/pretrain/xray_resample_plinder_v2p1/box96.dat
+ligand_radius: -1
+pocket_radius: -1
+use_xray: true
+cache_size: 32
+normalize: false
+subset_n: 106000
+subset_xray_only: true
+subset_val_n: 100
+n_lig_ch: 7
+n_poc_ch: 4

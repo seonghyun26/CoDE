@@ -1,0 +1,6 @@
+defaults: [_base, _self_]
+name: cdg_v2_clean_ID30
+condition: atomblob_density_gradmag
+pretrain:
+  experiment: cdg_v2_clean_ID30
+  gpus: 0-3

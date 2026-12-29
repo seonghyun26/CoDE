@@ -1,0 +1,15 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+aevplig,AEV-PLIG,recorded,lp_edrscc_v2,FULL,1320,5,0.5521,0.0166,0.5273,0.0147,1.5931,0.0322
+aevplig,AEV-PLIG,recorded,lp_edrscc_v2,CASF-clean,92,5,0.5916,0.0210,0.5348,0.0280,1.7367,0.0543
+aevplig,AEV-PLIG,recorded,lp_edrscc_v2_cl1,CL1,1166,5,0.5954,0.0134,0.5616,0.0151,1.4791,0.0216
+aevplig,AEV-PLIG,recorded,lp_edrscc_v2_cl12,CL2,1149,5,0.5885,0.0153,0.5563,0.0132,1.4661,0.0263
+aevplig,AEV-PLIG,recorded,lp_edrscc_v2_cl123,CL3,733,5,0.5150,0.0164,0.4762,0.0200,1.5738,0.0307
+aevplig,AEV-PLIG,evaluated,lp_edrscc_v2,FULL,1320,5,0.5521,0.0166,0.5273,0.0147,1.5931,0.0322
+aevplig,AEV-PLIG,evaluated,lp_edrscc_v2,CASF-clean,92,5,0.5916,0.0210,0.5348,0.0280,1.7367,0.0543
+aevplig,AEV-PLIG,evaluated,lp_edrscc_v2,CASF-nontrain,124,5,0.6422,0.0297,0.6008,0.0364,1.6449,0.0535
+aevplig,AEV-PLIG,evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.5150,0.0164,0.4762,0.0200,1.5738,0.0307
+aevplig,AEV-PLIG,evaluated,lp_edrscc_v2_cl123,CL3-ID30,262,5,0.4731,0.0367,0.4360,0.0312,1.7501,0.0527
+aevplig,AEV-PLIG,evaluated,lp_edrscc_v2_cl123,CL3-ID60,454,5,0.4812,0.0196,0.4491,0.0189,1.6867,0.0302
+aevplig,AEV-PLIG,evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.4520,0.0306,0.4083,0.0308,1.6372,0.0329
+aevplig,AEV-PLIG,evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID30,262,5,0.4350,0.0360,0.3987,0.0462,1.7622,0.0458
+aevplig,AEV-PLIG,evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID60,454,5,0.4418,0.0292,0.3939,0.0357,1.7185,0.0313

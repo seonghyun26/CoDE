@@ -1,0 +1,33 @@
+arm,cause,n,n_failing,n_molecules,pct_of_failing,pct_of_molecules
+AR,benzene read as diene,2,4,7655,50.0,0.026
+AR,"aromatic, not kekulizable",2,4,7655,50.0,0.026
+AR,sign artefact,0,4,7655,0.0,0.0
+AR,flat non-aromatic ring,0,4,7655,0.0,0.0
+Pocket2Mol,benzene read as diene,38,70,7772,54.29,0.489
+Pocket2Mol,"aromatic, not kekulizable",14,70,7772,20.0,0.18
+Pocket2Mol,sign artefact,2,70,7772,2.86,0.026
+Pocket2Mol,flat non-aromatic ring,16,70,7772,22.86,0.206
+DiffSBDD,benzene read as diene,75,89,7720,84.27,0.972
+DiffSBDD,"aromatic, not kekulizable",11,89,7720,12.36,0.142
+DiffSBDD,sign artefact,0,89,7720,0.0,0.0
+DiffSBDD,flat non-aromatic ring,3,89,7720,3.37,0.039
+TargetDiff,benzene read as diene,604,652,7287,92.64,8.289
+TargetDiff,"aromatic, not kekulizable",42,652,7287,6.44,0.576
+TargetDiff,sign artefact,2,652,7287,0.31,0.027
+TargetDiff,flat non-aromatic ring,4,652,7287,0.61,0.055
+DecompDiff,benzene read as diene,87,121,6427,71.9,1.354
+DecompDiff,"aromatic, not kekulizable",34,121,6427,28.1,0.529
+DecompDiff,sign artefact,0,121,6427,0.0,0.0
+DecompDiff,flat non-aromatic ring,0,121,6427,0.0,0.0
+FuncBind,benzene read as diene,1150,1773,7895,64.86,14.566
+FuncBind,"aromatic, not kekulizable",14,1773,7895,0.79,0.177
+FuncBind,sign artefact,182,1773,7895,10.27,2.305
+FuncBind,flat non-aromatic ring,427,1773,7895,24.08,5.408
+VoxBind,benzene read as diene,1506,1666,7888,90.4,19.092
+VoxBind,"aromatic, not kekulizable",139,1666,7888,8.34,1.762
+VoxBind,sign artefact,3,1666,7888,0.18,0.038
+VoxBind,flat non-aromatic ring,18,1666,7888,1.08,0.228
+CoDE,benzene read as diene,1544,1769,7873,87.28,19.611
+CoDE,"aromatic, not kekulizable",205,1769,7873,11.59,2.604
+CoDE,sign artefact,4,1769,7873,0.23,0.051
+CoDE,flat non-aromatic ring,16,1769,7873,0.9,0.203

@@ -1,0 +1,208 @@
+method,n_molecules,group,check,cannot_fail_here,pct_pass
+Reference ligand,79,,PoseBusters valid,False,96.203
+AR,7615,,PoseBusters valid,False,69.862
+Pocket2Mol,7772,,PoseBusters valid,False,73.623
+DiffSBDD,7700,,PoseBusters valid,False,56.273
+TargetDiff,7287,,PoseBusters valid,False,60.779
+DecompDiff,6427,,PoseBusters valid,False,81.08
+FuncBind,7895,,PoseBusters valid,False,50.057
+VoxBind,7888,,PoseBusters valid,False,69.295
+CoDE,7873,,PoseBusters valid,False,67.471
+Reference ligand,79,Bond geometry,bond_lengths,False,100.0
+Reference ligand,79,Bond geometry,bond_angles,False,100.0
+Reference ligand,79,Planarity,aromatic_ring_flatness,False,100.0
+Reference ligand,79,Planarity,double_bond_flatness,False,100.0
+Reference ligand,79,Ring pucker,non-aromatic_ring_non-flatness,False,98.734
+Reference ligand,79,Valence & connectivity,sanitization,False,100.0
+Reference ligand,79,Valence & connectivity,all_atoms_connected,False,100.0
+Reference ligand,79,Valence & connectivity,inchi_convertible,False,100.0
+Reference ligand,79,Valence & connectivity,no_radicals,False,100.0
+Reference ligand,79,Protein clash & overlap,minimum_distance_to_protein,False,97.468
+Reference ligand,79,Protein clash & overlap,volume_overlap_with_protein,False,100.0
+Reference ligand,79,Protein clash & overlap,protein-ligand_maximum_distance,False,100.0
+Reference ligand,79,Protein clash & overlap,minimum_distance_to_organic_cofactors,True,100.0
+Reference ligand,79,Protein clash & overlap,minimum_distance_to_inorganic_cofactors,True,100.0
+Reference ligand,79,Protein clash & overlap,minimum_distance_to_waters,True,100.0
+Reference ligand,79,Protein clash & overlap,volume_overlap_with_organic_cofactors,True,100.0
+Reference ligand,79,Protein clash & overlap,volume_overlap_with_inorganic_cofactors,True,100.0
+Reference ligand,79,Protein clash & overlap,volume_overlap_with_waters,True,100.0
+Reference ligand,79,Self-clash & energy,internal_steric_clash,False,100.0
+Reference ligand,79,Self-clash & energy,internal_energy,False,100.0
+Reference ligand,79,Not scored,mol_pred_loaded,False,100.0
+Reference ligand,79,Not scored,mol_cond_loaded,False,100.0
+AR,7615,Bond geometry,bond_lengths,False,98.004
+AR,7615,Bond geometry,bond_angles,False,86.579
+AR,7615,Planarity,aromatic_ring_flatness,False,91.53
+AR,7615,Planarity,double_bond_flatness,False,96.875
+AR,7615,Ring pucker,non-aromatic_ring_non-flatness,False,99.947
+AR,7615,Valence & connectivity,sanitization,False,100.0
+AR,7615,Valence & connectivity,all_atoms_connected,False,100.0
+AR,7615,Valence & connectivity,inchi_convertible,False,100.0
+AR,7615,Valence & connectivity,no_radicals,False,100.0
+AR,7615,Protein clash & overlap,minimum_distance_to_protein,False,96.113
+AR,7615,Protein clash & overlap,volume_overlap_with_protein,False,99.606
+AR,7615,Protein clash & overlap,protein-ligand_maximum_distance,False,100.0
+AR,7615,Protein clash & overlap,minimum_distance_to_organic_cofactors,True,100.0
+AR,7615,Protein clash & overlap,minimum_distance_to_inorganic_cofactors,True,100.0
+AR,7615,Protein clash & overlap,minimum_distance_to_waters,True,100.0
+AR,7615,Protein clash & overlap,volume_overlap_with_organic_cofactors,True,100.0
+AR,7615,Protein clash & overlap,volume_overlap_with_inorganic_cofactors,True,100.0
+AR,7615,Protein clash & overlap,volume_overlap_with_waters,True,100.0
+AR,7615,Self-clash & energy,internal_steric_clash,False,89.915
+AR,7615,Self-clash & energy,internal_energy,False,99.107
+AR,7655,Not scored,mol_pred_loaded,False,100.0
+AR,7655,Not scored,mol_cond_loaded,False,100.0
+Pocket2Mol,7772,Bond geometry,bond_lengths,False,89.642
+Pocket2Mol,7772,Bond geometry,bond_angles,False,97.967
+Pocket2Mol,7772,Planarity,aromatic_ring_flatness,False,99.537
+Pocket2Mol,7772,Planarity,double_bond_flatness,False,98.598
+Pocket2Mol,7772,Ring pucker,non-aromatic_ring_non-flatness,False,99.099
+Pocket2Mol,7772,Valence & connectivity,sanitization,False,100.0
+Pocket2Mol,7772,Valence & connectivity,all_atoms_connected,False,100.0
+Pocket2Mol,7772,Valence & connectivity,inchi_convertible,False,100.0
+Pocket2Mol,7772,Valence & connectivity,no_radicals,False,100.0
+Pocket2Mol,7772,Protein clash & overlap,minimum_distance_to_protein,False,83.209
+Pocket2Mol,7772,Protein clash & overlap,volume_overlap_with_protein,False,99.421
+Pocket2Mol,7772,Protein clash & overlap,protein-ligand_maximum_distance,False,100.0
+Pocket2Mol,7772,Protein clash & overlap,minimum_distance_to_organic_cofactors,True,100.0
+Pocket2Mol,7772,Protein clash & overlap,minimum_distance_to_inorganic_cofactors,True,100.0
+Pocket2Mol,7772,Protein clash & overlap,minimum_distance_to_waters,True,100.0
+Pocket2Mol,7772,Protein clash & overlap,volume_overlap_with_organic_cofactors,True,100.0
+Pocket2Mol,7772,Protein clash & overlap,volume_overlap_with_inorganic_cofactors,True,100.0
+Pocket2Mol,7772,Protein clash & overlap,volume_overlap_with_waters,True,100.0
+Pocket2Mol,7772,Self-clash & energy,internal_steric_clash,False,99.241
+Pocket2Mol,7772,Self-clash & energy,internal_energy,False,99.82
+Pocket2Mol,7772,Not scored,mol_pred_loaded,False,100.0
+Pocket2Mol,7772,Not scored,mol_cond_loaded,False,100.0
+DiffSBDD,7700,Bond geometry,bond_lengths,False,81.026
+DiffSBDD,7700,Bond geometry,bond_angles,False,78.779
+DiffSBDD,7700,Planarity,aromatic_ring_flatness,False,99.896
+DiffSBDD,7700,Planarity,double_bond_flatness,False,99.494
+DiffSBDD,7700,Ring pucker,non-aromatic_ring_non-flatness,False,98.844
+DiffSBDD,7700,Valence & connectivity,sanitization,False,100.0
+DiffSBDD,7700,Valence & connectivity,all_atoms_connected,False,100.0
+DiffSBDD,7700,Valence & connectivity,inchi_convertible,False,100.0
+DiffSBDD,7700,Valence & connectivity,no_radicals,False,100.0
+DiffSBDD,7700,Protein clash & overlap,minimum_distance_to_protein,False,79.039
+DiffSBDD,7700,Protein clash & overlap,volume_overlap_with_protein,False,94.351
+DiffSBDD,7700,Protein clash & overlap,protein-ligand_maximum_distance,False,99.987
+DiffSBDD,7700,Protein clash & overlap,minimum_distance_to_organic_cofactors,True,100.0
+DiffSBDD,7700,Protein clash & overlap,minimum_distance_to_inorganic_cofactors,True,100.0
+DiffSBDD,7700,Protein clash & overlap,minimum_distance_to_waters,True,100.0
+DiffSBDD,7700,Protein clash & overlap,volume_overlap_with_organic_cofactors,True,100.0
+DiffSBDD,7700,Protein clash & overlap,volume_overlap_with_inorganic_cofactors,True,100.0
+DiffSBDD,7700,Protein clash & overlap,volume_overlap_with_waters,True,100.0
+DiffSBDD,7700,Self-clash & energy,internal_steric_clash,False,93.532
+DiffSBDD,7700,Self-clash & energy,internal_energy,False,98.597
+DiffSBDD,7720,Not scored,mol_pred_loaded,False,100.0
+DiffSBDD,7720,Not scored,mol_cond_loaded,False,100.0
+TargetDiff,7287,Bond geometry,bond_lengths,False,98.861
+TargetDiff,7287,Bond geometry,bond_angles,False,77.453
+TargetDiff,7287,Planarity,aromatic_ring_flatness,False,99.973
+TargetDiff,7287,Planarity,double_bond_flatness,False,99.986
+TargetDiff,7287,Ring pucker,non-aromatic_ring_non-flatness,False,91.053
+TargetDiff,7287,Valence & connectivity,sanitization,False,100.0
+TargetDiff,7287,Valence & connectivity,all_atoms_connected,False,100.0
+TargetDiff,7287,Valence & connectivity,inchi_convertible,False,100.0
+TargetDiff,7287,Valence & connectivity,no_radicals,False,100.0
+TargetDiff,7287,Protein clash & overlap,minimum_distance_to_protein,False,89.914
+TargetDiff,7287,Protein clash & overlap,volume_overlap_with_protein,False,99.643
+TargetDiff,7287,Protein clash & overlap,protein-ligand_maximum_distance,False,100.0
+TargetDiff,7287,Protein clash & overlap,minimum_distance_to_organic_cofactors,True,100.0
+TargetDiff,7287,Protein clash & overlap,minimum_distance_to_inorganic_cofactors,True,100.0
+TargetDiff,7287,Protein clash & overlap,minimum_distance_to_waters,True,100.0
+TargetDiff,7287,Protein clash & overlap,volume_overlap_with_organic_cofactors,True,100.0
+TargetDiff,7287,Protein clash & overlap,volume_overlap_with_inorganic_cofactors,True,100.0
+TargetDiff,7287,Protein clash & overlap,volume_overlap_with_waters,True,100.0
+TargetDiff,7287,Self-clash & energy,internal_steric_clash,False,93.866
+TargetDiff,7287,Self-clash & energy,internal_energy,False,98.257
+TargetDiff,7798,Not scored,mol_pred_loaded,False,100.0
+TargetDiff,7798,Not scored,mol_cond_loaded,False,100.0
+DecompDiff,6427,Bond geometry,bond_lengths,False,97.837
+DecompDiff,6427,Bond geometry,bond_angles,False,96.141
+DecompDiff,6427,Planarity,aromatic_ring_flatness,False,100.0
+DecompDiff,6427,Planarity,double_bond_flatness,False,98.164
+DecompDiff,6427,Ring pucker,non-aromatic_ring_non-flatness,False,98.117
+DecompDiff,6427,Valence & connectivity,sanitization,False,100.0
+DecompDiff,6427,Valence & connectivity,all_atoms_connected,False,100.0
+DecompDiff,6427,Valence & connectivity,inchi_convertible,False,99.984
+DecompDiff,6427,Valence & connectivity,no_radicals,False,100.0
+DecompDiff,6427,Protein clash & overlap,minimum_distance_to_protein,False,90.12
+DecompDiff,6427,Protein clash & overlap,volume_overlap_with_protein,False,99.658
+DecompDiff,6427,Protein clash & overlap,protein-ligand_maximum_distance,False,100.0
+DecompDiff,6427,Protein clash & overlap,minimum_distance_to_organic_cofactors,True,100.0
+DecompDiff,6427,Protein clash & overlap,minimum_distance_to_inorganic_cofactors,True,100.0
+DecompDiff,6427,Protein clash & overlap,minimum_distance_to_waters,True,100.0
+DecompDiff,6427,Protein clash & overlap,volume_overlap_with_organic_cofactors,True,100.0
+DecompDiff,6427,Protein clash & overlap,volume_overlap_with_inorganic_cofactors,True,100.0
+DecompDiff,6427,Protein clash & overlap,volume_overlap_with_waters,True,100.0
+DecompDiff,6427,Self-clash & energy,internal_steric_clash,False,96.795
+DecompDiff,6427,Self-clash & energy,internal_energy,False,99.347
+DecompDiff,6427,Not scored,mol_pred_loaded,False,100.0
+DecompDiff,6427,Not scored,mol_cond_loaded,False,100.0
+FuncBind,7895,Bond geometry,bond_lengths,False,76.922
+FuncBind,7895,Bond geometry,bond_angles,False,85.472
+FuncBind,7895,Planarity,aromatic_ring_flatness,False,100.0
+FuncBind,7895,Planarity,double_bond_flatness,False,100.0
+FuncBind,7895,Ring pucker,non-aromatic_ring_non-flatness,False,77.543
+FuncBind,7895,Valence & connectivity,sanitization,False,100.0
+FuncBind,7895,Valence & connectivity,all_atoms_connected,False,100.0
+FuncBind,7895,Valence & connectivity,inchi_convertible,False,100.0
+FuncBind,7895,Valence & connectivity,no_radicals,False,100.0
+FuncBind,7895,Protein clash & overlap,minimum_distance_to_protein,False,95.921
+FuncBind,7895,Protein clash & overlap,volume_overlap_with_protein,False,99.633
+FuncBind,7895,Protein clash & overlap,protein-ligand_maximum_distance,False,100.0
+FuncBind,7895,Protein clash & overlap,minimum_distance_to_organic_cofactors,True,100.0
+FuncBind,7895,Protein clash & overlap,minimum_distance_to_inorganic_cofactors,True,100.0
+FuncBind,7895,Protein clash & overlap,minimum_distance_to_waters,True,100.0
+FuncBind,7895,Protein clash & overlap,volume_overlap_with_organic_cofactors,True,100.0
+FuncBind,7895,Protein clash & overlap,volume_overlap_with_inorganic_cofactors,True,100.0
+FuncBind,7895,Protein clash & overlap,volume_overlap_with_waters,True,100.0
+FuncBind,7895,Self-clash & energy,internal_steric_clash,False,93.034
+FuncBind,7895,Self-clash & energy,internal_energy,False,94.896
+FuncBind,7895,Not scored,mol_pred_loaded,False,100.0
+FuncBind,7895,Not scored,mol_cond_loaded,False,100.0
+VoxBind,7888,Bond geometry,bond_lengths,False,97.097
+VoxBind,7888,Bond geometry,bond_angles,False,94.485
+VoxBind,7888,Planarity,aromatic_ring_flatness,False,99.987
+VoxBind,7888,Planarity,double_bond_flatness,False,100.0
+VoxBind,7888,Ring pucker,non-aromatic_ring_non-flatness,False,78.879
+VoxBind,7888,Valence & connectivity,sanitization,False,100.0
+VoxBind,7888,Valence & connectivity,all_atoms_connected,False,100.0
+VoxBind,7888,Valence & connectivity,inchi_convertible,False,100.0
+VoxBind,7888,Valence & connectivity,no_radicals,False,100.0
+VoxBind,7888,Protein clash & overlap,minimum_distance_to_protein,False,98.745
+VoxBind,7888,Protein clash & overlap,volume_overlap_with_protein,False,99.823
+VoxBind,7888,Protein clash & overlap,protein-ligand_maximum_distance,False,100.0
+VoxBind,7888,Protein clash & overlap,minimum_distance_to_organic_cofactors,True,100.0
+VoxBind,7888,Protein clash & overlap,minimum_distance_to_inorganic_cofactors,True,100.0
+VoxBind,7888,Protein clash & overlap,minimum_distance_to_waters,True,100.0
+VoxBind,7888,Protein clash & overlap,volume_overlap_with_organic_cofactors,True,100.0
+VoxBind,7888,Protein clash & overlap,volume_overlap_with_inorganic_cofactors,True,100.0
+VoxBind,7888,Protein clash & overlap,volume_overlap_with_waters,True,100.0
+VoxBind,7888,Self-clash & energy,internal_steric_clash,False,95.918
+VoxBind,7888,Self-clash & energy,internal_energy,False,97.49
+VoxBind,7892,Not scored,mol_pred_loaded,False,99.949
+VoxBind,7892,Not scored,mol_cond_loaded,False,100.0
+CoDE,7873,Bond geometry,bond_lengths,False,96.431
+CoDE,7873,Bond geometry,bond_angles,False,94.081
+CoDE,7873,Planarity,aromatic_ring_flatness,False,100.0
+CoDE,7873,Planarity,double_bond_flatness,False,100.0
+CoDE,7873,Ring pucker,non-aromatic_ring_non-flatness,False,77.531
+CoDE,7873,Valence & connectivity,sanitization,False,100.0
+CoDE,7873,Valence & connectivity,all_atoms_connected,False,100.0
+CoDE,7873,Valence & connectivity,inchi_convertible,False,100.0
+CoDE,7873,Valence & connectivity,no_radicals,False,100.0
+CoDE,7873,Protein clash & overlap,minimum_distance_to_protein,False,98.361
+CoDE,7873,Protein clash & overlap,volume_overlap_with_protein,False,99.911
+CoDE,7873,Protein clash & overlap,protein-ligand_maximum_distance,False,100.0
+CoDE,7873,Protein clash & overlap,minimum_distance_to_organic_cofactors,True,100.0
+CoDE,7873,Protein clash & overlap,minimum_distance_to_inorganic_cofactors,True,100.0
+CoDE,7873,Protein clash & overlap,minimum_distance_to_waters,True,100.0
+CoDE,7873,Protein clash & overlap,volume_overlap_with_organic_cofactors,True,100.0
+CoDE,7873,Protein clash & overlap,volume_overlap_with_inorganic_cofactors,True,100.0
+CoDE,7873,Protein clash & overlap,volume_overlap_with_waters,True,100.0
+CoDE,7873,Self-clash & energy,internal_steric_clash,False,94.716
+CoDE,7873,Self-clash & energy,internal_energy,False,97.422
+CoDE,7881,Not scored,mol_pred_loaded,False,99.898
+CoDE,7881,Not scored,mol_cond_loaded,False,100.0

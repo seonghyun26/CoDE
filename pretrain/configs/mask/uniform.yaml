@@ -1,0 +1,6 @@
+# @package mae
+defaults:
+  - _base
+  - _self_
+mask_strategy: uniform
+mask_ratio: 0.5

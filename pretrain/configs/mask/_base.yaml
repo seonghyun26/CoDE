@@ -1,0 +1,9 @@
+# @package mae
+block_size: 8
+mask_ratio_min: null
+mask_ratio_max: null
+mask_curriculum: false
+mask_curriculum_epochs: null
+mask_curriculum_steps: null
+mask_channel_independent: false
+mask_group_ratios: null

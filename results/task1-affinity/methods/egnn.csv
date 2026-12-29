@@ -1,0 +1,15 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+egnn,EGNN (GET repo),recorded,lp_edrscc_v2,FULL,1320,5,0.5933,0.0079,0.5828,0.0069,1.4330,0.0138
+egnn,EGNN (GET repo),recorded,lp_edrscc_v2,CASF-clean,92,5,0.6337,0.0206,0.6290,0.0173,1.5911,0.0240
+egnn,EGNN (GET repo),recorded,lp_edrscc_v2_cl1,CL1,1166,5,0.6101,0.0060,0.5899,0.0051,1.4130,0.0054
+egnn,EGNN (GET repo),recorded,lp_edrscc_v2_cl12,CL2,1149,5,0.6214,0.0088,0.5969,0.0082,1.3843,0.0133
+egnn,EGNN (GET repo),recorded,lp_edrscc_v2_cl123,CL3,733,5,0.5950,0.0038,0.5610,0.0045,1.4033,0.0095
+egnn,EGNN (GET repo),evaluated,lp_edrscc_v2,FULL,1320,5,0.5933,0.0079,0.5828,0.0069,1.4330,0.0138
+egnn,EGNN (GET repo),evaluated,lp_edrscc_v2,CASF-clean,92,5,0.6337,0.0206,0.6290,0.0173,1.5911,0.0240
+egnn,EGNN (GET repo),evaluated,lp_edrscc_v2,CASF-nontrain,124,5,0.6323,0.0105,0.6068,0.0091,1.5729,0.0211
+egnn,EGNN (GET repo),evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.5950,0.0038,0.5610,0.0045,1.4033,0.0095
+egnn,EGNN (GET repo),evaluated,lp_edrscc_v2_cl123,CL3-ID30,262,5,0.5332,0.0095,0.4985,0.0095,1.6327,0.0137
+egnn,EGNN (GET repo),evaluated,lp_edrscc_v2_cl123,CL3-ID60,454,5,0.5691,0.0061,0.5391,0.0066,1.5108,0.0118
+egnn,EGNN (GET repo),evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.5830,0.0049,0.5490,0.0042,1.4186,0.0038
+egnn,EGNN (GET repo),evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID30,262,5,0.5227,0.0120,0.4874,0.0122,1.6471,0.0175
+egnn,EGNN (GET repo),evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID60,454,5,0.5585,0.0081,0.5269,0.0077,1.5244,0.0087

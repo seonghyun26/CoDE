@@ -1,0 +1,205 @@
+variant,method,n_molecules,n_checks_failed,checks,pct
+core,Reference ligand,79,0,(passes every check),96.203
+core,Reference ligand,79,1,non-aromatic_ring_non-flatness,1.266
+core,Reference ligand,79,1,bond_angles,0.0
+core,Reference ligand,79,1,internal_steric_clash,0.0
+core,Reference ligand,79,1,internal_energy,0.0
+core,Reference ligand,79,1,minimum_distance_to_protein,2.532
+core,Reference ligand,79,1,bond_lengths,0.0
+core,Reference ligand,79,2,bond_angles + bond_lengths,0.0
+core,Reference ligand,79,2,internal_energy + internal_steric_clash,0.0
+core,Reference ligand,79,2,internal_steric_clash + non-aromatic_ring_non-flatness,0.0
+core,Reference ligand,79,2,bond_angles + non-aromatic_ring_non-flatness,0.0
+core,Reference ligand,79,2,bond_angles + internal_steric_clash,0.0
+core,Reference ligand,79,2,minimum_distance_to_protein + non-aromatic_ring_non-flatness,0.0
+core,Reference ligand,79,2,bond_lengths + non-aromatic_ring_non-flatness,0.0
+core,Reference ligand,79,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.0
+core,Reference ligand,79,3,internal_energy + internal_steric_clash + non-aromatic_ring_non-flatness,0.0
+core,Reference ligand,79,3,bond_angles + bond_lengths + internal_steric_clash,0.0
+core,VoxBind,7888,0,(passes every check),69.295
+core,VoxBind,7888,1,non-aromatic_ring_non-flatness,18.978
+core,VoxBind,7888,1,bond_angles,2.345
+core,VoxBind,7888,1,internal_steric_clash,1.572
+core,VoxBind,7888,1,internal_energy,1.09
+core,VoxBind,7888,1,minimum_distance_to_protein,0.748
+core,VoxBind,7888,1,bond_lengths,0.57
+core,VoxBind,7888,2,bond_angles + bond_lengths,1.242
+core,VoxBind,7888,2,internal_energy + internal_steric_clash,0.735
+core,VoxBind,7888,2,internal_steric_clash + non-aromatic_ring_non-flatness,0.469
+core,VoxBind,7888,2,bond_angles + non-aromatic_ring_non-flatness,0.444
+core,VoxBind,7888,2,bond_angles + internal_steric_clash,0.38
+core,VoxBind,7888,2,minimum_distance_to_protein + non-aromatic_ring_non-flatness,0.216
+core,VoxBind,7888,2,bond_lengths + non-aromatic_ring_non-flatness,0.254
+core,VoxBind,7888,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.254
+core,VoxBind,7888,3,internal_energy + internal_steric_clash + non-aromatic_ring_non-flatness,0.216
+core,VoxBind,7888,3,bond_angles + bond_lengths + internal_steric_clash,0.266
+core,CoDE,7873,0,(passes every check),67.471
+core,CoDE,7873,1,non-aromatic_ring_non-flatness,19.268
+core,CoDE,7873,1,bond_angles,2.261
+core,CoDE,7873,1,internal_steric_clash,1.943
+core,CoDE,7873,1,internal_energy,0.597
+core,CoDE,7873,1,minimum_distance_to_protein,0.953
+core,CoDE,7873,1,bond_lengths,0.762
+core,CoDE,7873,2,bond_angles + bond_lengths,1.219
+core,CoDE,7873,2,internal_energy + internal_steric_clash,1.042
+core,CoDE,7873,2,internal_steric_clash + non-aromatic_ring_non-flatness,0.711
+core,CoDE,7873,2,bond_angles + non-aromatic_ring_non-flatness,0.622
+core,CoDE,7873,2,bond_angles + internal_steric_clash,0.318
+core,CoDE,7873,2,minimum_distance_to_protein + non-aromatic_ring_non-flatness,0.279
+core,CoDE,7873,2,bond_lengths + non-aromatic_ring_non-flatness,0.254
+core,CoDE,7873,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.457
+core,CoDE,7873,3,internal_energy + internal_steric_clash + non-aromatic_ring_non-flatness,0.318
+core,CoDE,7873,3,bond_angles + bond_lengths + internal_steric_clash,0.241
+all,Reference ligand,79,0,(passes every check),96.203
+all,Reference ligand,79,1,non-aromatic_ring_non-flatness,1.266
+all,Reference ligand,79,1,bond_angles,0.0
+all,Reference ligand,79,1,minimum_distance_to_protein,2.532
+all,Reference ligand,79,1,bond_lengths,0.0
+all,Reference ligand,79,1,aromatic_ring_flatness,0.0
+all,Reference ligand,79,1,internal_steric_clash,0.0
+all,Reference ligand,79,1,internal_energy,0.0
+all,Reference ligand,79,2,bond_angles + bond_lengths,0.0
+all,Reference ligand,79,2,bond_lengths + non-aromatic_ring_non-flatness,0.0
+all,Reference ligand,79,2,minimum_distance_to_protein + volume_overlap_with_protein,0.0
+all,Reference ligand,79,2,bond_angles + internal_steric_clash,0.0
+all,Reference ligand,79,2,bond_angles + minimum_distance_to_protein,0.0
+all,Reference ligand,79,2,bond_lengths + minimum_distance_to_protein,0.0
+all,Reference ligand,79,2,bond_angles + non-aromatic_ring_non-flatness,0.0
+all,Reference ligand,79,3,bond_angles + bond_lengths + minimum_distance_to_protein,0.0
+all,Reference ligand,79,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.0
+all,AR,7615,0,(passes every check),69.862
+all,AR,7615,1,non-aromatic_ring_non-flatness,0.039
+all,AR,7615,1,bond_angles,6.106
+all,AR,7615,1,minimum_distance_to_protein,1.891
+all,AR,7615,1,bond_lengths,0.394
+all,AR,7615,1,aromatic_ring_flatness,6.553
+all,AR,7615,1,internal_steric_clash,4.636
+all,AR,7615,1,internal_energy,0.341
+all,AR,7615,2,bond_angles + bond_lengths,0.932
+all,AR,7615,2,bond_lengths + non-aromatic_ring_non-flatness,0.0
+all,AR,7615,2,minimum_distance_to_protein + volume_overlap_with_protein,0.171
+all,AR,7615,2,bond_angles + internal_steric_clash,2.193
+all,AR,7615,2,bond_angles + minimum_distance_to_protein,0.446
+all,AR,7615,2,bond_lengths + minimum_distance_to_protein,0.013
+all,AR,7615,2,bond_angles + non-aromatic_ring_non-flatness,0.0
+all,AR,7615,3,bond_angles + bond_lengths + minimum_distance_to_protein,0.013
+all,AR,7615,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.0
+all,Pocket2Mol,7772,0,(passes every check),73.623
+all,Pocket2Mol,7772,1,non-aromatic_ring_non-flatness,0.592
+all,Pocket2Mol,7772,1,bond_angles,0.244
+all,Pocket2Mol,7772,1,minimum_distance_to_protein,12.532
+all,Pocket2Mol,7772,1,bond_lengths,6.227
+all,Pocket2Mol,7772,1,aromatic_ring_flatness,0.154
+all,Pocket2Mol,7772,1,internal_steric_clash,0.27
+all,Pocket2Mol,7772,1,internal_energy,0.142
+all,Pocket2Mol,7772,2,bond_angles + bond_lengths,0.669
+all,Pocket2Mol,7772,2,bond_lengths + non-aromatic_ring_non-flatness,0.077
+all,Pocket2Mol,7772,2,minimum_distance_to_protein + volume_overlap_with_protein,0.399
+all,Pocket2Mol,7772,2,bond_angles + internal_steric_clash,0.0
+all,Pocket2Mol,7772,2,bond_angles + minimum_distance_to_protein,0.09
+all,Pocket2Mol,7772,2,bond_lengths + minimum_distance_to_protein,1.608
+all,Pocket2Mol,7772,2,bond_angles + non-aromatic_ring_non-flatness,0.0
+all,Pocket2Mol,7772,3,bond_angles + bond_lengths + minimum_distance_to_protein,0.862
+all,Pocket2Mol,7772,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.051
+all,DiffSBDD,7700,0,(passes every check),56.273
+all,DiffSBDD,7700,1,non-aromatic_ring_non-flatness,0.714
+all,DiffSBDD,7700,1,bond_angles,6.675
+all,DiffSBDD,7700,1,minimum_distance_to_protein,8.091
+all,DiffSBDD,7700,1,bond_lengths,5.636
+all,DiffSBDD,7700,1,aromatic_ring_flatness,0.039
+all,DiffSBDD,7700,1,internal_steric_clash,1.468
+all,DiffSBDD,7700,1,internal_energy,0.182
+all,DiffSBDD,7700,2,bond_angles + bond_lengths,4.987
+all,DiffSBDD,7700,2,bond_lengths + non-aromatic_ring_non-flatness,0.0
+all,DiffSBDD,7700,2,minimum_distance_to_protein + volume_overlap_with_protein,2.364
+all,DiffSBDD,7700,2,bond_angles + internal_steric_clash,0.688
+all,DiffSBDD,7700,2,bond_angles + minimum_distance_to_protein,2.052
+all,DiffSBDD,7700,2,bond_lengths + minimum_distance_to_protein,1.338
+all,DiffSBDD,7700,2,bond_angles + non-aromatic_ring_non-flatness,0.065
+all,DiffSBDD,7700,3,bond_angles + bond_lengths + minimum_distance_to_protein,1.844
+all,DiffSBDD,7700,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.026
+all,TargetDiff,7287,0,(passes every check),60.779
+all,TargetDiff,7287,1,non-aromatic_ring_non-flatness,5.27
+all,TargetDiff,7287,1,bond_angles,15.411
+all,TargetDiff,7287,1,minimum_distance_to_protein,5.901
+all,TargetDiff,7287,1,bond_lengths,0.192
+all,TargetDiff,7287,1,aromatic_ring_flatness,0.014
+all,TargetDiff,7287,1,internal_steric_clash,2.209
+all,TargetDiff,7287,1,internal_energy,0.261
+all,TargetDiff,7287,2,bond_angles + bond_lengths,0.618
+all,TargetDiff,7287,2,bond_lengths + non-aromatic_ring_non-flatness,0.027
+all,TargetDiff,7287,2,minimum_distance_to_protein + volume_overlap_with_protein,0.192
+all,TargetDiff,7287,2,bond_angles + internal_steric_clash,1.688
+all,TargetDiff,7287,2,bond_angles + minimum_distance_to_protein,1.688
+all,TargetDiff,7287,2,bond_lengths + minimum_distance_to_protein,0.014
+all,TargetDiff,7287,2,bond_angles + non-aromatic_ring_non-flatness,1.523
+all,TargetDiff,7287,3,bond_angles + bond_lengths + minimum_distance_to_protein,0.096
+all,TargetDiff,7287,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.069
+all,DecompDiff,6427,0,(passes every check),81.08
+all,DecompDiff,6427,1,non-aromatic_ring_non-flatness,1.758
+all,DecompDiff,6427,1,bond_angles,1.649
+all,DecompDiff,6427,1,minimum_distance_to_protein,7.686
+all,DecompDiff,6427,1,bond_lengths,0.607
+all,DecompDiff,6427,1,aromatic_ring_flatness,0.0
+all,DecompDiff,6427,1,internal_steric_clash,1.867
+all,DecompDiff,6427,1,internal_energy,0.202
+all,DecompDiff,6427,2,bond_angles + bond_lengths,0.716
+all,DecompDiff,6427,2,bond_lengths + non-aromatic_ring_non-flatness,0.0
+all,DecompDiff,6427,2,minimum_distance_to_protein + volume_overlap_with_protein,0.233
+all,DecompDiff,6427,2,bond_angles + internal_steric_clash,0.265
+all,DecompDiff,6427,2,bond_angles + minimum_distance_to_protein,0.389
+all,DecompDiff,6427,2,bond_lengths + minimum_distance_to_protein,0.171
+all,DecompDiff,6427,2,bond_angles + non-aromatic_ring_non-flatness,0.016
+all,DecompDiff,6427,3,bond_angles + bond_lengths + minimum_distance_to_protein,0.233
+all,DecompDiff,6427,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.0
+all,FuncBind,7895,0,(passes every check),50.057
+all,FuncBind,7895,1,non-aromatic_ring_non-flatness,14.06
+all,FuncBind,7895,1,bond_angles,2.901
+all,FuncBind,7895,1,minimum_distance_to_protein,1.406
+all,FuncBind,7895,1,bond_lengths,8.119
+all,FuncBind,7895,1,aromatic_ring_flatness,0.0
+all,FuncBind,7895,1,internal_steric_clash,1.571
+all,FuncBind,7895,1,internal_energy,2.217
+all,FuncBind,7895,2,bond_angles + bond_lengths,4.319
+all,FuncBind,7895,2,bond_lengths + non-aromatic_ring_non-flatness,2.913
+all,FuncBind,7895,2,minimum_distance_to_protein + volume_overlap_with_protein,0.19
+all,FuncBind,7895,2,bond_angles + internal_steric_clash,0.431
+all,FuncBind,7895,2,bond_angles + minimum_distance_to_protein,0.241
+all,FuncBind,7895,2,bond_lengths + minimum_distance_to_protein,0.532
+all,FuncBind,7895,2,bond_angles + non-aromatic_ring_non-flatness,1.254
+all,FuncBind,7895,3,bond_angles + bond_lengths + minimum_distance_to_protein,0.355
+all,FuncBind,7895,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,1.596
+all,VoxBind,7888,0,(passes every check),69.295
+all,VoxBind,7888,1,non-aromatic_ring_non-flatness,18.978
+all,VoxBind,7888,1,bond_angles,2.345
+all,VoxBind,7888,1,minimum_distance_to_protein,0.748
+all,VoxBind,7888,1,bond_lengths,0.57
+all,VoxBind,7888,1,aromatic_ring_flatness,0.013
+all,VoxBind,7888,1,internal_steric_clash,1.572
+all,VoxBind,7888,1,internal_energy,1.09
+all,VoxBind,7888,2,bond_angles + bond_lengths,1.242
+all,VoxBind,7888,2,bond_lengths + non-aromatic_ring_non-flatness,0.254
+all,VoxBind,7888,2,minimum_distance_to_protein + volume_overlap_with_protein,0.114
+all,VoxBind,7888,2,bond_angles + internal_steric_clash,0.38
+all,VoxBind,7888,2,bond_angles + minimum_distance_to_protein,0.051
+all,VoxBind,7888,2,bond_lengths + minimum_distance_to_protein,0.0
+all,VoxBind,7888,2,bond_angles + non-aromatic_ring_non-flatness,0.444
+all,VoxBind,7888,3,bond_angles + bond_lengths + minimum_distance_to_protein,0.038
+all,VoxBind,7888,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.254
+all,CoDE,7873,0,(passes every check),67.471
+all,CoDE,7873,1,non-aromatic_ring_non-flatness,19.268
+all,CoDE,7873,1,bond_angles,2.261
+all,CoDE,7873,1,minimum_distance_to_protein,0.953
+all,CoDE,7873,1,bond_lengths,0.762
+all,CoDE,7873,1,aromatic_ring_flatness,0.0
+all,CoDE,7873,1,internal_steric_clash,1.943
+all,CoDE,7873,1,internal_energy,0.597
+all,CoDE,7873,2,bond_angles + bond_lengths,1.219
+all,CoDE,7873,2,bond_lengths + non-aromatic_ring_non-flatness,0.254
+all,CoDE,7873,2,minimum_distance_to_protein + volume_overlap_with_protein,0.025
+all,CoDE,7873,2,bond_angles + internal_steric_clash,0.318
+all,CoDE,7873,2,bond_angles + minimum_distance_to_protein,0.064
+all,CoDE,7873,2,bond_lengths + minimum_distance_to_protein,0.076
+all,CoDE,7873,2,bond_angles + non-aromatic_ring_non-flatness,0.622
+all,CoDE,7873,3,bond_angles + bond_lengths + minimum_distance_to_protein,0.025
+all,CoDE,7873,3,bond_angles + bond_lengths + non-aromatic_ring_non-flatness,0.457

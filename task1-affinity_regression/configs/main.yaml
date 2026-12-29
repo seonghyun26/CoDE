@@ -1,0 +1,8 @@
+defaults:
+  - model: ???
+  - data: lp_pdbbind
+  - _self_
+
+gpu: null
+num_workers: 0
+out_dir: null

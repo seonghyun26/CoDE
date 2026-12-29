@@ -1,0 +1,2 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+code_without_d,Without D,recorded,lp_edrscc_v2_cl123,CL3,733,,0.6517,0.0047,0.6215,0.0047,1.3255,0.0097

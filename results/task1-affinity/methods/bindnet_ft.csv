@@ -1,0 +1,7 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+bindnet_ft,BindNet (pretrained),evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.5882,0.0150,0.5472,0.0092,1.5280,0.0509
+bindnet_ft,BindNet (pretrained),evaluated,lp_edrscc_v2_cl123,CL3-ID30,262,5,0.5752,0.0075,0.5391,0.0092,1.6649,0.0400
+bindnet_ft,BindNet (pretrained),evaluated,lp_edrscc_v2_cl123,CL3-ID60,454,5,0.5840,0.0137,0.5546,0.0111,1.5887,0.0325
+bindnet_ft,BindNet (pretrained),evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.5778,0.0297,0.5435,0.0225,1.6573,0.1705
+bindnet_ft,BindNet (pretrained),evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID30,262,5,0.6242,0.0344,0.5831,0.0346,1.6666,0.1649
+bindnet_ft,BindNet (pretrained),evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID60,454,5,0.6163,0.0249,0.5869,0.0204,1.6528,0.1530

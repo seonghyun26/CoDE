@@ -1,0 +1,21 @@
+model_name: v1
+n_channels: 32
+patch_size: 8
+input_mode: atomblob_density
+with_gradmag: true
+n_in_channels: 13
+dim: 512
+depth: 12
+heads: 8
+mlp_ratio: 4
+dropout: 0.1
+pos_encoding: learnable
+rope_fast: false
+n_struct_channels: 0
+dual_head: false
+head_hidden_dim: 67
+head_depth: 2
+patch_embed_mode: channel_group
+channel_groups: [7, 4, 2]
+channel_group_dropout: 0.0
+head_style: patch_mlp

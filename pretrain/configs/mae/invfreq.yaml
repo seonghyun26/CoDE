@@ -1,0 +1,5 @@
+defaults:
+  - _base
+  - _self_
+channel_weighting: inv_freq
+channel_weight_clip_ratio: 30.0

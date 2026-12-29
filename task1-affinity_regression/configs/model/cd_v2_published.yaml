@@ -1,0 +1,6 @@
+defaults: [_base, _self_]
+name: 260925_cd_champrecipe
+run_dir: exps/pretrain/260925_cd_champrecipe_100m_v2
+epoch: 30
+condition: atomblob_density
+readouts: [{name: mean, pool: mean, head: default}]

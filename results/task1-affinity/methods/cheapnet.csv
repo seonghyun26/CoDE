@@ -1,0 +1,15 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+cheapnet,CheapNet,recorded,lp_edrscc_v2,FULL,,5,0.6285,0.0031,0.6043,0.0031,1.4170,0.0143
+cheapnet,CheapNet,recorded,lp_edrscc_v2,CASF-clean,92,5,0.6815,0.0350,0.6494,0.0368,1.5387,0.0672
+cheapnet,CheapNet,recorded,lp_edrscc_v2_cl1,CL1,,5,0.6437,0.0066,0.6093,0.0094,1.4091,0.0252
+cheapnet,CheapNet,recorded,lp_edrscc_v2_cl12,CL2,,5,0.6452,0.0118,0.6078,0.0125,1.3784,0.0287
+cheapnet,CheapNet,recorded,lp_edrscc_v2_cl123,CL3,,5,0.5924,0.0239,0.5507,0.0239,1.4619,0.0410
+cheapnet,CheapNet,evaluated,lp_edrscc_v2,FULL,1315,5,0.6285,0.0031,0.6043,0.0031,1.4170,0.0143
+cheapnet,CheapNet,evaluated,lp_edrscc_v2,CASF-clean,92,5,0.6815,0.0350,0.6494,0.0368,1.5387,0.0672
+cheapnet,CheapNet,evaluated,lp_edrscc_v2,CASF-nontrain,124,5,0.7170,0.0264,0.6943,0.0275,1.4539,0.0590
+cheapnet,CheapNet,evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.5924,0.0239,0.5507,0.0239,1.4619,0.0410
+cheapnet,CheapNet,evaluated,lp_edrscc_v2_cl123,CL3-ID30,262,5,0.5435,0.0234,0.5110,0.0213,1.6370,0.0361
+cheapnet,CheapNet,evaluated,lp_edrscc_v2_cl123,CL3-ID60,454,5,0.5696,0.0203,0.5349,0.0189,1.5435,0.0324
+cheapnet,CheapNet,evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.5668,0.0244,0.5288,0.0219,1.4958,0.0614
+cheapnet,CheapNet,evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID30,262,5,0.5671,0.0144,0.5288,0.0113,1.6444,0.0527
+cheapnet,CheapNet,evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID60,454,5,0.5680,0.0230,0.5281,0.0217,1.5531,0.0523

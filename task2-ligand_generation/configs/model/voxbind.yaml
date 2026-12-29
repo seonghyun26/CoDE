@@ -1,0 +1,33 @@
+model_name: voxbind
+n_channels: 32
+ch_mults: [1, 2, 2, 4]
+is_attn: [False, False, True, True]
+n_blocks: 2
+n_groups: 16
+dropout: .1
+with_density: false
+density_encoder_type: cnn
+density_encoder_blocks: 1
+density_vit:
+  patch: 8
+  dim: 192
+  depth: 6
+  heads: 6
+  mlp_ratio: 4
+  dropout: 0.1
+  n_in_channels: null
+density_pretrained_path: null
+density_freeze: false
+density_mask_ligand: false
+density_encoder_sees_ligand: false
+density_mask_threshold: 0.2
+density_mask_dilate: 2
+density_attenuate: false
+density_attenuate_sigma: 7.0
+density_attenuate_quantile: 0.90
+density_attenuate_strength: 1.0
+density_attenuate_noise_sigma: 7.0
+density_noise_alpha: 1.0
+density_noise_sigma: 0.0
+density_encoder_amp: false
+fusion: proj_sum

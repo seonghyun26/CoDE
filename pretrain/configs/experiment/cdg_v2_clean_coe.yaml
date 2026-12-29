@@ -1,0 +1,14 @@
+# @package _global_
+defaults:
+  - cdg_v2_clean
+  - _self_
+
+exp_name: cdg_v2_clean_coe
+input_mode: atomblob
+with_gradmag: false
+model:
+  input_mode: atomblob
+  with_gradmag: false
+  n_in_channels: 11
+  channel_groups: [7, 4]
+wandb_tags: [pretrain, cdg, 100m, v2, mask075, atombias, atomblob7, CoDE_pretrain_v1, clean, coe, table2]

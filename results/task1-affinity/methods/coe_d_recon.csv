@@ -1,0 +1,2 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+coe_d_recon,CoE + D recon,recorded,lp_edrscc_v2_cl123,CL3,733,,0.5968,0.0212,0.5624,0.0145,1.4209,0.0480

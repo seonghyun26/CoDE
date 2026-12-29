@@ -1,0 +1,14 @@
+defaults: [lp_pdbbind, _self_]
+name: sixset_onehead
+splits: [lp_edrscc_v2]
+test_sets:
+  lp_edrscc_v2:
+    FULL: null
+    CASF-nontrain: casf2016_nontrain_cohort.csv
+    CASF-clean: casf2016_clean_cohort.csv
+    CL1: cl1_test_cohort.csv
+    CL2: cl12_test_cohort.csv
+    CL3: cl123_test_cohort.csv
+    CL3-ID60: cl123_test_novel60_cohort.csv
+    CL3-ID30: cl123_test_novel30_cohort.csv
+select_split: lp_edrscc_v2

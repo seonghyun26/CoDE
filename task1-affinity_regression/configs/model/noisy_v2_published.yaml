@@ -1,0 +1,6 @@
+defaults: [_base, _self_]
+name: 260918_cdg_v2_empirical_noise_noise_input
+run_dir: exps/pretrain/260918_cdg_v2_empirical_noise
+epoch: 49
+condition: atomblob_density_gradmag
+readouts: [{name: mean, pool: mean, head: default}]

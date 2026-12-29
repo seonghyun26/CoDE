@@ -1,0 +1,15 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+moltrans,MolTrans,recorded,lp_edrscc_v2,FULL,1311,5,0.4939,0.0301,0.4609,0.0262,1.5672,0.0559
+moltrans,MolTrans,recorded,lp_edrscc_v2,CASF-clean,92,5,0.5287,0.0257,0.5001,0.0352,1.7325,0.0338
+moltrans,MolTrans,recorded,lp_edrscc_v2_cl1,CL1,1166,5,0.4991,0.0357,0.4671,0.0336,1.5638,0.0511
+moltrans,MolTrans,recorded,lp_edrscc_v2_cl12,CL2,1149,5,0.5131,0.0269,0.4778,0.0255,1.5283,0.0401
+moltrans,MolTrans,recorded,lp_edrscc_v2_cl123,CL3,733,5,0.4153,0.1311,0.4044,0.1159,1.5846,0.0759
+moltrans,MolTrans,evaluated,lp_edrscc_v2,FULL,1311,5,0.4939,0.0301,0.4609,0.0262,1.5672,0.0559
+moltrans,MolTrans,evaluated,lp_edrscc_v2,CASF-clean,92,5,0.5287,0.0257,0.5001,0.0352,1.7325,0.0338
+moltrans,MolTrans,evaluated,lp_edrscc_v2,CASF-nontrain,124,5,0.5181,0.0329,0.4900,0.0427,1.7310,0.0474
+moltrans,MolTrans,evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.4153,0.1311,0.4044,0.1159,1.5846,0.0759
+moltrans,MolTrans,evaluated,lp_edrscc_v2_cl123,CL3-ID30,262,5,0.3723,0.1705,0.3797,0.1696,1.7635,0.1052
+moltrans,MolTrans,evaluated,lp_edrscc_v2_cl123,CL3-ID60,454,5,0.3951,0.1419,0.3910,0.1372,1.6787,0.0765
+moltrans,MolTrans,evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.3634,0.1762,0.3440,0.1418,1.6293,0.1056
+moltrans,MolTrans,evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID30,262,5,0.3454,0.1978,0.3519,0.1728,1.8121,0.1705
+moltrans,MolTrans,evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID60,454,5,0.3446,0.1957,0.3326,0.1730,1.7171,0.1234

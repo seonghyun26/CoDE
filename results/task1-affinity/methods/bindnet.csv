@@ -1,0 +1,15 @@
+method,variant,source,split,test_set,n,n_seeds,pearson_mean,pearson_std,spearman_mean,spearman_std,rmse_mean,rmse_std
+bindnet,BindNet,recorded,lp_edrscc_v2,FULL,1320,5,0.5262,0.0253,0.5074,0.0187,1.5832,0.1049
+bindnet,BindNet,recorded,lp_edrscc_v2,CASF-clean,92,5,0.5734,0.0304,0.5566,0.0220,1.6960,0.0609
+bindnet,BindNet,recorded,lp_edrscc_v2_cl1,CL1,1166,5,0.5332,0.0241,0.5042,0.0219,1.5766,0.1039
+bindnet,BindNet,recorded,lp_edrscc_v2_cl12,CL2,1149,5,0.5448,0.0248,0.5162,0.0222,1.6256,0.0936
+bindnet,BindNet,recorded,lp_edrscc_v2_cl123,CL3,,5,0.4800,0.0136,0.4576,0.0133,1.5626,0.0359
+bindnet,BindNet,evaluated,lp_edrscc_v2,FULL,1320,3,0.5257,0.0200,0.5047,0.0231,1.6033,0.0627
+bindnet,BindNet,evaluated,lp_edrscc_v2,CASF-clean,92,5,0.5734,0.0304,0.5566,0.0220,1.6960,0.0609
+bindnet,BindNet,evaluated,lp_edrscc_v2,CASF-nontrain,124,5,0.5551,0.0295,0.5318,0.0287,1.7178,0.0435
+bindnet,BindNet,evaluated,lp_edrscc_v2_cl123,CL3,733,5,0.4800,0.0136,0.4574,0.0134,1.5609,0.0353
+bindnet,BindNet,evaluated,lp_edrscc_v2_cl123,CL3-ID30,262,5,0.4259,0.0285,0.4329,0.0196,1.7511,0.0343
+bindnet,BindNet,evaluated,lp_edrscc_v2_cl123,CL3-ID60,454,5,0.4730,0.0129,0.4608,0.0119,1.6386,0.0261
+bindnet,BindNet,evaluated,lp_edrscc_v2_cl123_ID30,CL3,733,5,0.4355,0.0320,0.4393,0.0153,1.6550,0.0680
+bindnet,BindNet,evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID30,262,5,0.3880,0.0405,0.4199,0.0308,1.8281,0.0587
+bindnet,BindNet,evaluated,lp_edrscc_v2_cl123_ID30,CL3-ID60,454,5,0.4350,0.0347,0.4446,0.0252,1.7283,0.0644
